@@ -9,7 +9,7 @@ title: "Nopeiden voittojen tekoälykäyttötapausten priorisointi"
 meta_title: "Priorisoi nopeiden voittojen tekoälykäyttötapaukset niin, että ensimmäiset tulokset ovat positiivisia"
 meta_description: "Neljän ehdon on täytyttävä, ennen kuin nopean voiton käyttötapaus voidaan priorisoida. Näin testaat ne ja vertailet hyötyjä toisiinsa."
 excerpt: >
-  Jokainen käyttötapaus näyttää hyvältä paperilla. Nopeiden voittojen saavuttamiseksi katso nämä neljä yhteistä piirrettä: data on saatavilla, nykyiset ja tulevat kustannukset ovat tiedossa, omistajuus toteutuu ja lopputulos kytkeytyy asiakkaan saamaan arvoon.
+  Moni tekoälykäyttötapaus näyttää hyvältä paperilla. Nopeiden voittojen saavuttamiseksi katso nämä neljä yhteistä piirrettä: data on saatavilla, nykyiset ja tulevat kustannukset ovat tiedossa, omistajuus toteutuu ja lopputulos kytkeytyy asiakkaan saamaan arvoon.
 reading_time: 3.5
 cta_btn: Aloita tekoälykäyttötapausten priorisointi
 cta-header: "Aloita keskustelu."
