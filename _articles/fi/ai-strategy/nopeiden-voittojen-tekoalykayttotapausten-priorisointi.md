@@ -23,9 +23,9 @@ list_image: *hero
 list_image_alt: *hero_alt
 lang_vers: /en/articles/ai-strategy/prioritizing-quick-win-ai-use-cases-for-a-positive-roi/
 highlighted: true
-published: false
+published: true
 visible: true
-sitemap: false
+sitemap: true
 ---
 
 ## Nopeat onnistumiset vauhdittavat tulevaa
