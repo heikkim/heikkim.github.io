@@ -55,7 +55,7 @@ Esihenkilöiden kehottaminen "käyttämään tekoälyä enemmän" tai heidän os
 
 Muutos käynnistyy sillä hetkellä, kun johtaja mallintaa sitä itse avoimesti. Kuvittele osallistuvasi tärkeään palaveriin mukanasi jäsennelty käsitys myyntiputken riskeistä, kilpailijoiden liikkeistä ja näihin liittyen jatkokysymyksistä. Palaverissa näytät ohimennen työnkulun, jolla rakensit kaiken kädenkäänteessä.
 
-Keskijohdossa ei vastusteta uusia tekoälytyökaluja. Siellä halutaan nähdä, miten tosissaan ylimmässä johdossa ollaan työkalujen suhteen.
+Keskijohdossa ei vastusteta tekoälyä. Siellä halutaan nähdä, miten tosissaan ylimmässä johdossa ollaan tekoälyn suhteen.
 
 ## Riman nostaminen
 

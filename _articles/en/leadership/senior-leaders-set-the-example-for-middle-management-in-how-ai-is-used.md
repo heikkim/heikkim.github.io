@@ -56,7 +56,7 @@ Telling managers to "use AI more" or sending them to a generic two-hour webinar 
 
 That shift happens the moment a director models it in the open. Imagine walking into an important meeting with a structured synthesis of sales pipeline risks, competitor moves, and sharp follow-up questions, and casually showing the exact workflow you used to build it in fifteen minutes instead of two hours.
 
-Middle management does not resist new AI tools. They wait to see whether the tools are actually used by the leadership team when the stakes are real.
+Middle management does not resist AI. They wait to see whether AI is actually embraced by the leadership team when the stakes are real.
 
 ## Raising the bar
 
