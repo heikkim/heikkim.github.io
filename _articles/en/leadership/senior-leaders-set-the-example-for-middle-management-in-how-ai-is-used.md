@@ -36,7 +36,7 @@ When senior executives look for the reason, they usually point one level down. M
 
 People in leadership roles need to be led too. It is not enough to expect them to change through simple encouragement. They change when the standards, questions, and visible habits at the very top shift first.
 
-> If a manager still spends hours in manual work and the executive team accepts that pace without question, the signal is unmistakable. **Manual effort is still the default, and AI remains optional.**
+> If people still spends hours in manual work and the executive team does not renew their leadership in the matter, the signal is unmistakable. **Manual effort is still the default, and AI remains optional.**
 
 Every week, your team members watch what gets praised, what gets questioned, and what passes without comment in leadership meetings. Those small moments set the real operating rules of the company far more effectively than any amount of slides titled "AI transformation".
 
@@ -46,7 +46,7 @@ Middle management traditionally carries heavy operational pressure with very lit
 
 Hesitation grows even stronger when nobody above them has demonstrated what good looks like. A manager does not want to be the one who brings an AI-generated analysis into a management review, misses a subtle flaw in the numbers, and loses credibility in front of the CEO. Without visible guardrails and working examples from the top, playing it safe is the most rational choice they can make.
 
-The old ways of doing, such as manually compiling status updates, pasting numbers into slides, and writing narrative summaries from scratch are outdated. The same way you would judge a construction worker who kept using a hammer where a nailgun belongs. If a manager still spends hours in manual work and the executive team accepts that pace without question, the signal is unmistakable. **Manual effort is still the default, and AI remains optional.**
+The old ways of doing, such as manually compiling status updates, pasting numbers into slides, and writing narrative summaries from scratch are outdated. The same way you would judge a construction worker who kept using a hammer where a nailgun belongs. If people still spends hours in manual work and the executive team does not renew their leadership in the matter, the signal is unmistakable. **Manual effort is still the default, and AI remains optional.**
 
 Worse, when directors themselves walk into meetings with unchallenged assumptions, loose agendas, or unfinished materials, middle managers draw a logical conclusion. AI is a side project for frontline staff rather than a serious leadership capability.
 

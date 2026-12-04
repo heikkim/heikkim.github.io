@@ -33,9 +33,9 @@ Useimpien yritysten johtoryhmät ovat jo ylittäneet ensimmäisen kynnyksen teko
 
 Ylimmän johdon tilanneanalyysissä kysymykset osoitetaan yleensä seuraavaan portaaseen. Keskijohdossa esihenkilöt vaikuttavat liian kiireisiltä, liian varovaisilta tai pitäytyvän tutuissa rutiineissaan. Todellisuudessa keskijohto lukee tilannetta täsmälleen oikein.
 
-Myös esihenkilöasemassa olevat ihmiset tarvitsevat johtamista. Pelkkä kannustaminen ei riitä vakuuttumaan heitä muuttamaan toimintaansa. Muutos tapahtuu vasta, kun vaatimustaso, 1to1:ssa esitettävät kysymykset ja näkyvät toimintatavat muuttuvat, ylimmästä johdosta alkaen.
+Myös esihenkilöasemassa olevat ihmiset tarvitsevat johtamista. Pelkkä kannustaminen ei riitä vakuuttumaan heitä muuttamaan toimintaansa. Muutos tapahtuu vasta, kun ylin johto näyttää esimerkkiä, korottaa vaatimustasoa, ja muuttaa keskustelua viikkopalavereissa.
 
-> Jos keskijohdossa edelleen käytetään tunteja manuaaliseen työhön ja asiasta ei ylempänä kiinnostuta, on sanaton viesti yksiselitteinen. **Manuaalinen työ on yhä oletusarvo, ja tekoäly puolestaan vapaaehtoinen lisä.**
+> Jos yrityksessä edelleen käytetään merkittävästi tunteja manuaaliseen työhön ja johto ei uudista johtamistaan asiassa, on sanaton viesti yksiselitteinen. **Manuaalinen työ on yhä oletusarvo, ja tekoäly puolestaan vapaaehtoinen lisä.**
 
 Tiimisi jäsenet seuraavat joka viikko, mistä asioista johdolta saa kiitosta, mitä kyseenalaistetaan ja mikä ohitetaan olankohautuksella. Nämä pienet, melkein huomaamattomat, hetket määrittävät yrityksen todelliset pelisäännöt huomattavasti tehokkaammin kuin yksikään kalvosulkeinen tekoälytransformaatiosta.
 
@@ -45,13 +45,13 @@ Keskijohto kantaa perinteisesti leijonanosan operatiivisesta paineesta. Aikapusk
 
 Jos kukaan ylempänä ei ole omin teoin määritellyt, miltä hyvä näyttää, kasvaa epäröinti entisestään. Yksikään esimies ei halua esitellä tekoälyllä tuotettua analyysiä, missata piilevää virhettä luvuissa ja menettää uskottavuuttaan toimitusjohtajan läsnäollessa. Ilman ylimmän johdon esimerkkiä on varman päälle pelaaminen järkevin valinta.
 
-Vanhat työtavat, kuten tilannekatsausten käsin koostaminen, lukujen kopioiminen kalvoille ja tiivistelmien kirjoittaminen tyhjästä, ovat auttamatta vanhentuneita. Samaan tapaan katsoisit rakennusmiestä, joka hakkaa yhä vasaralla tilanteessa, jossa naulapyssyä ilmiselvästi tarvittaisiin. Jos keskijohdossa edelleen käytetään tunteja manuaaliseen työhön ja asiasta ei ylempänä kiinnostuta, on sanaton viesti yksiselitteinen. **Manuaalinen työ on yhä oletusarvo, ja tekoäly puolestaan vapaaehtoinen lisä.**
+Vanhat työtavat, kuten tilannekatsausten käsin koostaminen, lukujen kopioiminen kalvoille ja tiivistelmien kirjoittaminen tyhjästä, ovat auttamatta vanhentuneita. Samaan tapaan katsoisit rakennusmiestä, joka hakkaa yhä vasaralla tilanteessa, jossa naulapyssyä ilmiselvästi tarvittaisiin. Jos yrityksessä edelleen käytetään merkittävästi tunteja manuaaliseen työhön ja johto ei uudista johtamistaan asiassa, on sanaton viesti yksiselitteinen. **Manuaalinen työ on yhä oletusarvo, ja tekoäly puolestaan vapaaehtoinen lisä.**
 
 Tilannetta hankaloittaa jos johtajat itse saapuvat palavereihin kevyin olettamin, löyhine agendoin tai keskeneräisten materiaalien kanssa. Keskijohdon johtopäätös on sinänsä looginen. Tekoäly on suorittavalle portaalle vastuutettu sivuprojekti, ei vakavasti otettava uusi johtamiskyvykkyys.
 
 ## Tekoälyosaamista ei voi delegoida
 
-Esihenkilöiden kehottaminen "käyttämään tekoälyä enemmän" tai heidän osallistuttamisensa yleisluontoiseen kahden tunnin webinaariin harvoin muuttaa mitään. Abstraktit kehotevinkit ja rohkaisu eivät pitkään kestä työviikon paineistettua ympäristöä. Kiireinen tiiminvetäjä ei hyödy teorialuennosta, vaan hänen on nähtävä, miten aito esihenkilötyö tehdään nopeammin ja terävämmin tekoälyn avulla.
+Esihenkilöiden kehottaminen "käyttämään tekoälyä enemmän" tai heidän osallistuttamisensa yleisluontoiseen kahden tunnin webinaariin harvoin muuttaa mitään. Abstraktit kehotevinkit ja rohkaisu eivät pitkään kestä työviikon paineistettua ympäristöä. Kiireinen tiiminvetäjä ei hyödy teorialuennosta. Han hyötyy, kun pääsee itse kokemaan, miten esihenkilötyötä tehdään tekoälyn aikakaudella.
 
 Muutos käynnistyy sillä hetkellä, kun johtaja mallintaa sitä itse avoimesti. Kuvittele osallistuvasi tärkeään palaveriin mukanasi jäsennelty käsitys myyntiputken riskeistä, kilpailijoiden liikkeistä ja näihin liittyen jatkokysymyksistä. Palaverissa näytät ohimennen työnkulun, jolla rakensit kaiken kädenkäänteessä.
 
