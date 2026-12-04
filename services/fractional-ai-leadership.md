@@ -14,7 +14,7 @@ meta_description: "Tekoälystrategia, käytännöt ja muutosjohtaminen PK-yrityk
       <h1>{{ service.title }}</h1>
       <h5>Strategista tekoälyjohtajuutta ja muutoksen aikaansaantia.</h5>
       <p>
-        Tekoälytyökalut ilman muutossunnitelmaa hyödyttävät vain rajallisesti. Suunnitelman lisäksi tarvitset johtajan, jonka vastuulla on muuttaa tekoälyn käytölle asetetut odotukset ja tavoitteet mitattaviksi tuloksiksi, hallitusti ja skaalautuvasti.
+        Tekoälytyökalut ilman muutossunnitelmaa hyödyttävät vain rajallisesti. Suunnitelman lisäksi tarvitset johtajan, jonka vastuulla on muuttaa tekoälyn käytölle asetetut odotukset ja tavoitteet mitattaviksi tuloksiksi, hallitusti ja skaalautuvasti. <a href="#the-model" class="content-link js-scroll-trigger">Palvelun sisältöön</a>
       </p>
     </div>
   </section>

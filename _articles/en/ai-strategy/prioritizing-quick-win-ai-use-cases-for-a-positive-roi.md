@@ -97,7 +97,7 @@ The benefit has to be written in a way the business recognises. Hours saved insi
 
 A use case candidate that saves four working hours a week for a team that keeps the old way doesn't end up saving much. Therefore, identify the part of work the use case touches and by when the team works in the new way.
 
-# Prioritize speed too!
+## Prioritize speed too!
 
 Favor AI use cases you can implement faster. This improves the likelihood to succeed later. Quick win AI use cases help make the company more elastic for AI transformation in the future.
 

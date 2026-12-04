@@ -14,7 +14,7 @@ meta_description: "Senior AI strategy, governance and hands-on execution for SME
       <h5>Strategic AI leadership without executive overhead.</h5>
       <p>
         Your company does not need another tool. It needs someone accountable for turning AI ambition into
-        governed, scaled and measurable results.
+        governed, scaled and measurable results. <a href="#the-model" class="content-link js-scroll-trigger">To service content</a>
       </p>
     </div>
   </section>
