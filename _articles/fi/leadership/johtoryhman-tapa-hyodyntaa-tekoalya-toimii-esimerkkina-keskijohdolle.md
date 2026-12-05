@@ -23,9 +23,9 @@ list_image: *hero
 list_image_alt: *hero_alt
 lang_vers: /en/articles/leadership/senior-leaders-set-the-example-for-middle-management-in-how-ai-is-used/
 highlighted: true
-published: false
+published: true
 visible: true
-sitemap: false
+sitemap: true
 ---
 ## Palaverien "hiljainen signaali"
 

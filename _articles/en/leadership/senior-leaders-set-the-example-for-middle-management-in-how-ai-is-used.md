@@ -23,9 +23,9 @@ list_image: *hero
 list_image_alt: *hero_alt
 lang_vers: /articles/leadership/johtoryhman-tapa-hyodyntaa-tekoalya-toimii-esimerkkina-keskijohdolle/
 highlighted: true
-published: false
+published: true
 visible: true
-sitemap: false
+sitemap: true
 ---
 
 ## The silent signal in every meeting
