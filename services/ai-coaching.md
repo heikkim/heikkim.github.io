@@ -15,7 +15,7 @@ meta_description: "Henkilökohtaista, käytännönläheistä AI-valmennusta joht
       <h5>Käytännön tekoälyvalmennusta johtajille, jotka valitsevat johtaa.</h5>
       <p>
         Tekoälyn tehokas käyttäminen omassa työssä on tuottavuuden uusi perustaso myös johtajille. Paras aika oppia käyttämään
-        tekoälyä tuomaan lisää aikaa kiireiseen yritysarkeen <strong>on juuri nyt</strong>.
+        tekoälyä tuomaan lisää aikaa kiireiseen yritysarkeen <strong>on juuri nyt</strong>. <a href="#the-model" class="content-link js-scroll-trigger">Palvelun sisältöön</a>
       </p>
     </div>
   </section>
@@ -62,7 +62,7 @@ meta_description: "Henkilökohtaista, käytännönläheistä AI-valmennusta joht
     </div>
   </section>
 
-  <section id="the-roadmap" class="text-center">
+  <section id="the-model" class="text-center">
       <h2>Kehity tekoälyn tehokäyttäjäksi</h2>
       <div class="small-box-header">
         <h4>Kehityspolku</h4>

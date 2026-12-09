@@ -14,11 +14,10 @@ meta_description: "Ratkaisut PK-yritysten tekoäly- ja dataongelmiin. Myös fasi
       <h1>{{ service.title }}</h1>
       <h5>Konkreettinen ratkaisu konkreettiseen ongelmaan.</h5>
       <p>
-        
         Tekoälyhaasteeseen, jossa nykyiset ratkaisumallit eivät tuota toivottua lopputulosta. 
         Ongelman tai liiketoimintamahdollisuuden hahmottamiseen, työstämään business casea, 
         joka kaipaa tarkempaa määrittelyä tai <strong>tekoälystrategiaa muotoilemaan, kun kaipaatte kokenutta silmäparia.</strong>
-        Muotoillaan ongelma kysymykseksi ja muunnetaan se toteutettavaksi suunnitelmaksi.
+        Muotoillaan ongelma kysymykseksi ja muunnetaan se toteutettavaksi suunnitelmaksi. <a href="#the-model" class="content-link js-scroll-trigger">Palvelun sisältöön</a>
       </p>
     </div>
   </section>
@@ -61,7 +60,7 @@ meta_description: "Ratkaisut PK-yritysten tekoäly- ja dataongelmiin. Myös fasi
     </div>
   </section>
 
-  <section id="the-framework" class="text-center">
+  <section id="the-model" class="text-center">
       <h2>Keskittyminen käsillä olevaan haasteeseen</h2>
       <div class="small-box-header">
         <h4>Kehittymisen elinkaari</h4>

@@ -16,7 +16,7 @@ meta_description: "Specific solutions to specific AI and data problems for SMEs 
       <p>
         For the AI question that does not fit a standard playbook. A specific data or AI roadblock, an opportunity
         you cannot size, a business case you need to understand<strong>or an AI strategy that requiring overhaul.</strong><br />Bring in the outside view, define the real problem and
-        turn it into an executable plan.
+        turn it into an executable plan. <a href="#the-model" class="content-link js-scroll-trigger">To service content</a>
       </p>
     </div>
   </section>
@@ -59,7 +59,7 @@ meta_description: "Specific solutions to specific AI and data problems for SMEs 
     </div>
   </section>
 
-  <section id="the-framework" class="text-center">
+  <section id="the-model" class="text-center">
       <h2>Kickstart focus on the problem</h2>
       <div class="row">
         <div class="col-md-6 col-lg-3 small-box">

@@ -14,7 +14,7 @@ meta_description: "One-to-one, hands-on AI coaching for senior leaders and board
       <h1>{{ service.title }}</h1>
       <h5>Hands-on AI fluency for leaders who want to lead, not just watch.</h5>
       <p>
-        Effective use of AI in your own work is the new baseline for executive productivity. The best time to learn how to use AI effectively is <strong>now</strong>.
+        Effective use of AI in your own work is the new baseline for executive productivity. The best time to learn how to use AI effectively is <strong>now</strong>. <a href="#the-model" class="content-link js-scroll-trigger">To service content</a>
       </p>
     </div>
   </section>
@@ -62,7 +62,7 @@ meta_description: "One-to-one, hands-on AI coaching for senior leaders and board
     </div>
   </section>
 
-  <section id="the-roadmap" class="text-center">
+  <section id="the-model" class="text-center">
       <h2>Becoming The AI Power User</h2>
       <div class="small-box-header">
         <h4>The Roadmap</h4>
@@ -126,9 +126,9 @@ meta_description: "One-to-one, hands-on AI coaching for senior leaders and board
       <div class="oth-crosslinks">
         <h5>Looking for something else</h5>
         <ul>
-          <li><strong>Fractional AI Leadership</strong> when you need continuous AI leadership to lead company change and large scale AI initiatives
+          <li><strong>Fractional AI Leadership</strong> when you need continuous AI leadership to lead company change and large scale AI initiatives 
           <br /><a class="content-link" href="/en/services/fractional-ai-leadership.html">Read more about Fractional AI Leadership for Companies</a></li>
-          <li><strong>AI Consulting</strong> when you have a specific project or problem to solve, or make that one-off workshop happen.
+          <li><strong>AI Consulting</strong> when you have a specific project or problem to solve, or make that one-off workshop happen. 
           <br /><a class="content-link" href="/en/services/ai-consulting.html">Read more about AI Consulting for Companies</a></li>
         </ul>
       </div>
