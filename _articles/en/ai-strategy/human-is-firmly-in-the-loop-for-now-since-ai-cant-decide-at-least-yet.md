@@ -22,10 +22,10 @@ meta_og_image_alt: *hero_alt
 list_image: *hero
 list_image_alt: *hero_alt
 lang_vers: /articles/ai-strategy/ihminen-pysyy-paatoksissa-mukana-koska-tekoaly-ei-osaa-paattaa-ainakaan-viela/
-highlighted: false
-published: false
+highlighted: true
+published: true
 visible: true
-sitemap: false
+sitemap: true
 ---
 
 ## A person still decides

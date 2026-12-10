@@ -22,10 +22,10 @@ meta_og_image_alt: *hero_alt
 list_image: *hero
 list_image_alt: *hero_alt
 lang_vers: /en/articles/ai-strategy/human-is-firmly-in-the-loop-for-now-since-ai-cant-decide-at-least-yet/
-highlighted: false
-published: false
+highlighted: true
+published: true
 visible: true
-sitemap: false
+sitemap: true
 ---
 
 ## Ihminen päättää yhä
