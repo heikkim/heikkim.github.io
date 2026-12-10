@@ -32,9 +32,9 @@ sitemap: true
 
 Nopeat voitot tekoälyn käyttöönoton alkuvaiheessa ovat erittäin tärkeitä. Ne ovat tapa osoittaa henkilöstölle tekoälyn olevan järkevä panostus yritykselle.
 
-Sopivien käyttötapausten löytäminen täytyy luonnollisesti tehdä ensin. Artikkeli [Tekoälyn käyttötapausten tunnistaminen yrityksessä]({% link _articles/en/ai-strategy/identifying-ai-use-cases-in-the-company.md %}) pilkkoo liiketoiminnan osiin ja auttaa luomaan listan hyödyllisiä käyttötapauksia.
+Sopivien käyttötapausten löytäminen täytyy luonnollisesti tehdä ensin. Artikkeli [Tekoälyn käyttötapausten tunnistaminen yrityksessä]({% link _articles/en/ai-strategy/identifying-ai-use-cases-in-the-company.md %}){: target="_blank" rel="noopener" title="Opens in a new tab"} pilkkoo liiketoiminnan osiin ja auttaa luomaan listan hyödyllisiä käyttötapauksia.
 
-Vain 16 prosenttia toimitusjohtajista kertoo saaneensa selkeän käsityksen tekoälyn tuottamasta ROI:sta, ja 23 prosenttia arvioi hyötyjen katoavan tehottomuuteen, ennen kuin mitään näkyy viivan alla. ([EY-Parthenon CEO Outlook Survey](https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow), lokakuu 2026)
+Vain 16 prosenttia toimitusjohtajista kertoo saaneensa selkeän käsityksen tekoälyn tuottamasta ROI:sta, ja 23 prosenttia arvioi hyötyjen katoavan tehottomuuteen, ennen kuin mitään näkyy viivan alla.<sup><a href="#sources" class="js-scroll-trigger">1</a></sup>
 
 Seuraavat neljä kohtaa auttavat tunnistamaan nopean voiton tekoälykäyttötapauksen:
 <ul class="success-list">
@@ -104,5 +104,11 @@ Suosi tekoälykäyttötapauksia, jotka pystyt tekemään nopeammin. Tämä paran
 Vertailun myötä tyypillisesti 1-2 kpl käyttötapauksista ovat ilmeisiä toteutettavia. Listalla on varmasti myös niitä, jotka jäävät odottamaan oppeja ensimmäisistä. 
 
 Tämän työn myötä saat käyttöösi toistettavan ja laajennettavissa olevan viitekehyksen. Prioriteetit muodostuvan helposti ymmärrettävän analyysin pohjalta. Ei "se, joka koviten huutaa" periatteella tai hierarkiaan perustuvien mielipiteiden perusteella.
+
+## Lähteet {#sources}
+
+<ol class="source-list">
+  <li id="source-1"><a href="https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow" target="_blank" rel="noopener" title="EY-Parthenon CEO Outlook Survey at EY (opens in new tab)">EY-Parthenon CEO Outlook Survey at EY, lokakuu 2026</a></li>
+</ol>
 
 [AI-konsultointi -palvelumme]({% link services/ai-consulting.md %}) auttaa rakentamaan priorisoidun tekoälykäyttötapauslistan yhdessä käytännön työtä tekevien tiimien kanssa. Samalla teemme myös business casen, joka auttaa hahmottamaan saatavia hyötyjä.

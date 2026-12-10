@@ -31,7 +31,7 @@ sitemap: true
 
 ## Myös omalla tekoälyosaamisellasi on väliä
 
-*Kahdeksankymmentä prosenttia toimitusjohtajista arvioi, että seuraavan kolmen vuoden aikana tekoäly muuttaa rooleja, taitoja ja työtapoja enemmän kuin henkilöstömäärää. Heistä vain 15 prosenttia kertoo, että tuottavuushyödyt investoidaan takaisin henkilöstön kehittämiseen.* ([EY-Parthenon CEO Outlook Survey](https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow), lokakuu 2026)
+*Kahdeksankymmentä prosenttia toimitusjohtajista arvioi, että seuraavan kolmen vuoden aikana tekoäly muuttaa rooleja, taitoja ja työtapoja enemmän kuin henkilöstömäärää. Heistä vain 15 prosenttia kertoo, että tuottavuushyödyt investoidaan takaisin henkilöstön kehittämiseen.*<sup><a href="#sources" class="js-scroll-trigger">1</a></sup>
 
 Näiden kahden luvun väliin mahtuva 65 % kerryttävät osaamisvajetta, ja sen umpeen kurominen alkaa peiliin katsomalla.
 
@@ -83,5 +83,11 @@ Kolme konkreettista tapaa aloittaa saman tien:
 Jokainen näistä on arkipäiväinen rutiini ja ottaa vain muutaman minuutin tarkistaa. Ensimmäisen kokeilun tulee olla riittävän pieni, jotta siitä voi oppia ja toistaa. Arviointikyky syntyy harjoittelusta. Harjoittelu alkaa työtehtävästä, jonka voit automatisoida jo tänään.
 
 Tällä tavoin rakentamasi osaaminen on laadultaan sellaista, jota kaikki muut yrityksessä kopioivat omaan arkeensa.
+
+## Lähteet {#sources}
+
+<ol class="source-list">
+  <li id="source-1"><a href="https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow" target="_blank" rel="noopener" title="EY-Parthenon CEO Outlook Survey at EY (opens in new tab)">EY-Parthenon CEO Outlook Survey at EY, lokakuu 2026</a></li>
+</ol>
 
 Johtajille suunnattu [AI Coaching -valmennuksemme]({% link services/ai-coaching.md %}) on tehty juuri tähän tarpeeseen. Aloitetaan arkisen työtehtävän kanssa ja lopetetaan ratkaisulla terästettynä. Saat mukaasi myös oman kehotekirjaston, automaatiot ja uuden tavan työskennellä.

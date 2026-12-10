@@ -31,7 +31,7 @@ sitemap: true
 
 ## Tekoälymuutos vaatii harkintaa
 
-Lähes puolet eurooppalaisista pk-yrityksistä käyttää jo tekoälyä. Euroopan komissio selvitti, miten. Vastauksena tuli *"pääosin rajatusti ja kokeilevasti"*. ([Eurobarometer](https://employment-social-affairs.ec.europa.eu/news/growing-use-ai-european-companies-2026-10-14_en), lokakuu 2026)
+Lähes puolet eurooppalaisista pk-yrityksistä käyttää jo tekoälyä. Euroopan komissio selvitti, miten. Vastauksena tuli *"pääosin rajatusti ja kokeilevasti"*.<sup><a href="#sources" class="js-scroll-trigger">1</a></sup>
 
 Rajatulta ja kokeilevalta se näyttää myös yritysten sisällä. Lisenssejä on usein hankittu useampaan työkaluun, ja näistä jonkun kokeilujakso on jäänyt jatkmatta. Kaikessa hiljaisuudessa joku myyntitiimissä käyttää tekoälyä luonnosten kirjoittamiseen. Yleinen käsitys **vaikuttaa** olevan se, että tekoälyllä on merkitystä yrityksen arjessa. Keskustelematta on jäänyt se, minkä liiketoiminnassa oikeastaan pitäisi muuttua tekoälyn käytön myötä.
 
@@ -64,7 +64,7 @@ Kun on kirkastettu, miten työ on muuttuu, työkaluvalinta ratkeaa lähes itsest
 
 Verrataanpa tätä tilanteeseen, jossa aloitetaan työkaluista. Seuraus on lähes ennalta-arvattava. Tiimit ratkaisevat omia ongelmiaan, jolloin työkalulisenssien määrä kasvaa ja kokeilut lisääntyvät. Vaikka jokainen kokeilu on sinänsä järkevä, jäävät tekoälyn käytön mittakaavahyödyt toteutumatta.
 
-Yrityksissä ongelmana on useimmiten omistajuus. Heinäkuussa 2026 toteutetussa 297 henkilöstöjohtajan (CHRO) kyselyssä kävi ilmi, että *"78 prosentilla johtajista ei ole yhteistä näkemystä siitä, missä tekoäly luo arvoa"* ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity)). Kun jokainen tiimi hyödyntää tekoälyä omalla tavallaan, on lopputuloksena nippu toisistaan irrallisia ja hajanaisia työkaluprojekteja. Seurauksena tästä saavutettujen liiketoimintahyötyjen osoittaminen muodostuu vaikeaksi.
+Yrityksissä ongelmana on useimmiten omistajuus. Heinäkuussa 2026 toteutetussa 297 henkilöstöjohtajan (CHRO) kyselyssä kävi ilmi, että *"78 prosentilla johtajista ei ole yhteistä näkemystä siitä, missä tekoäly luo arvoa"*<sup><a href="#sources" class="js-scroll-trigger">2</a></sup>. Kun jokainen tiimi hyödyntää tekoälyä omalla tavallaan, on lopputuloksena nippu toisistaan irrallisia ja hajanaisia työkaluprojekteja. Seurauksena tästä saavutettujen liiketoimintahyötyjen osoittaminen muodostuu vaikeaksi.
 
 Onnistunut muutos edellyttää vastuunsa tuntevaa johtajaa, joka ymmärtää kokonaiskuvan. Muutoin muutos on hidasta, tai hyytyy kokonaan.
 
@@ -87,5 +87,12 @@ Kahdelle jälkimmäiselle on yhteistä se, että kuukauden lopussa voit arvioida
 ## Ymmärrä ensin, hanki työkalut sitten
 
 Etenemisjärjestys on nopeutta tärkeämpää. Prioriteettien linjaaminen johtotasolla varmistaa, ettei organisaation AI-muutoshanke pirstaloidu ratkomaan kunkin tiimin omia ongelmia. Kerran asetetut ja kaikkialla ymmärretyt prioriteetit voittavat irralliset, tiimikohtaiset ja siiloutuneet hankkeet.
+
+## Lähteet {#sources}
+
+<ol class="source-list">
+  <li id="source-1"><a href="https://employment-social-affairs.ec.europa.eu/news/growing-use-ai-european-companies-2026-10-14_en" target="_blank" rel="noopener" title="Eurobarometer at European Commission (opens in new tab)">Eurobarometer at European Commission, lokakuu 2026</a></li>
+  <li id="source-2"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity" target="_blank" rel="noopener" title="Gartner HR Research at Gartner (opens in new tab)">Gartner HR Research at Gartner, lokakuu 2026</a></li>
+</ol>
 
 Yrityksille ja organisaatioille suunnattu [AI Consulting -palvelumme]({% link services/ai-consulting.md %}) alkaa sitoumuksettomalla keskustelulla siitä, miten tekoäly aidosti muuttaisi yrityksenne toimintatapaa.

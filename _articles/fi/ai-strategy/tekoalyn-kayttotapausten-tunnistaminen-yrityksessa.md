@@ -32,7 +32,7 @@ sitemap: true
 
 Tekoälyn tuottavuusyhtälö on toistaiseksi ratkaisematta.
 
-*"97 prosenttia organisaatioista ei saavuta kustannussäästötavoitteitaan pelkän tuottavuuden kasvun avulla."* ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity), lokakuu 2026). Ristiriita odotusten kanssa on jyrkkä, sillä neljä viidestä hallitusammattilaisesta *"odottaa tekoälyn lisäävän tuottavuutta ja tuovan kustannussäästöjä."*
+*"97 prosenttia organisaatioista ei saavuta kustannussäästötavoitteitaan pelkän tuottavuuden kasvun avulla."*<sup><a href="#sources" class="js-scroll-trigger">1</a></sup>. Ristiriita odotusten kanssa on jyrkkä, sillä neljä viidestä hallitusammattilaisesta *"odottaa tekoälyn lisäävän tuottavuutta ja tuovan kustannussäästöjä."*
 
 Kyllä se niin on, että **tekoälyssä on potentiaalia nostamaan tuottavuutta yrityksissä**. Hyödyt kuitenkin muuttuvat konkreettisiksi vasta, kun arjessa tehtävä työ muuttuu tehokkaammaksi, laadukkaammaksi tai nopeammaksi. Aloita tunnistamalla liiketoiminnasta paikka, jossa muutos toisi tuntuvaa hyötyä. Toista tätä tunnistamistyötä, kunnes listattuna on 5-10 kpl tekoälyn käyttötapauksia. Saatavan hyödyn mitattavuus on tärkeää, joten keskity aluksi selkeämpiin tapauksiin.
 
@@ -69,7 +69,7 @@ Muutamat tyypilliset sudenkuopat saavat kehityshankkeen hyytymään ja hukkaavat
 
 **Datan valmiustaso ei ole riittävä.** käyttötapaus näyttää "paperilla" selkeältä ja ilmeiseltä, mutta asiakasdata on lukossa vanhassa järjestelmässä, tarvittavat luvut tihkuvat satunnaisesti sähköpostiin tiistaina ja WhatsAppiin perjantaina, ja joinain viikkoina eivät lainkaan. Pilotti jää kalkkiviivoille.
 
-**Ongelma löytyy prosessista itsestään.** Puolet toimitusjohtajista (50 %) nimeää tekoälyteknologiat viimeisen 12 kuukauden merkittävimmäksi tuottavuuden ajuriksi, vain hiukan edelle liiketoimintaprosessien uudelleensuunnittelua (46 %). ([EY-Parthenon CEO Outlook Survey](https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow), lokakuu 2026) Luvut ovat lähes tasoissa, mutta juuri jälkimmäisen vaiheen yritykset jättävät usein väliin. Tekoälymuutoksessa on loppujen lopuksi kyse siitä, miten työ tehdään.
+**Ongelma löytyy prosessista itsestään.** Puolet toimitusjohtajista (50 %) nimeää tekoälyteknologiat viimeisen 12 kuukauden merkittävimmäksi tuottavuuden ajuriksi, vain hiukan edelle liiketoimintaprosessien uudelleensuunnittelua (46 %).<sup><a href="#sources" class="js-scroll-trigger">2</a></sup> Luvut ovat lähes tasoissa, mutta juuri jälkimmäisen vaiheen yritykset jättävät usein väliin. Tekoälymuutoksessa on loppujen lopuksi kyse siitä, miten työ tehdään.
 
 Valjasta tekoälymalli osaksi prosessia, jonka perusteita ei ole kyseenalaistettu, niin lopputuloksena saat saman prosessin, mutta **ehkä** nopeampana. **Toisinaan oikea päätös on suunnitella prosessi kokonaan uusiksi.** Tekoälyä ehdit lisätä vielä senkin jälkeen.
 
@@ -91,6 +91,13 @@ Varaudu myös muutokseen liittyviin tunteisiin ja anna niille tilaa. Lähimpän�
 
 Pilotin jälkeen on tärkeää tehdä päätös jatkosta pikaisesti. Johdonmukaisuuden puute opettaa organisaatiolle, että tekoälyyn käytetty aika meny hukkaan. Ennakoimalla päätöksenteon kriteerit vältät tilanteet, joissa korjailet tekoälyyn liittyviä mielipiteitä jälkikäteen.
 
+## Lähteet {#sources}
+
+<ol class="source-list">
+  <li id="source-1"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity" target="_blank" rel="noopener" title="Gartner HR Research at Gartner (opens in new tab)">Gartner HR Research at Gartner, lokakuu 2026</a></li>
+  <li id="source-2"><a href="https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow" target="_blank" rel="noopener" title="EY-Parthenon CEO Outlook Survey at EY (opens in new tab)">EY-Parthenon CEO Outlook Survey at EY, lokakuu 2026</a></li>
+</ol>
+
 [AI Consulting -palvelumme]({% link services/ai-consulting.md %}) auttaa rakentamaan priorisoidun listan tekoälyn käyttötapauksista. Lista rakennetaan yhdessä varsinaista työtä tekevien tiimien kanssa, ja tarvittaessa viemme kriittiset ensimmäiset käyttötapaukset myös tuotantoon asti.
 
-Tämä artikkeli on toinen osa sarjasta Liikkeelle tekoälyn kanssa. Ensimmäisessä osassa tarkastellaan, miten tekoälyn liikkuvaan maaliin kannattaa alkaa osua: [Tekoälymuutos alkaa mahdollisuuden ymmärtämisestä]({% link _articles/fi/ai-strategy/tekoalymuutos-alkaa-mahdollisuuden-ymmartamisesta.md %}).
+Tämä artikkeli on toinen osa sarjasta Liikkeelle tekoälyn kanssa. Ensimmäisessä osassa tarkastellaan, miten tekoälyn liikkuvaan maaliin kannattaa alkaa osua: [Tekoälymuutos alkaa mahdollisuuden ymmärtämisestä]({% link _articles/fi/ai-strategy/tekoalymuutos-alkaa-mahdollisuuden-ymmartamisesta.md %}){: target="_blank" rel="noopener" title="Opens in a new tab"}.

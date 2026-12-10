@@ -31,7 +31,7 @@ sitemap: true
 
 ## Your own AI skills matter too
 
-*Eighty percent of CEOs say AI will change roles, skills and ways of working more than it will change headcount over the next three years. Only 15 percent of them say the productivity gains are being reinvested in workforce development.* ([EY-Parthenon CEO Outlook Survey](https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow), October 2026)
+*Eighty percent of CEOs say AI will change roles, skills and ways of working more than it will change headcount over the next three years. Only 15 percent of them say the productivity gains are being reinvested in workforce development.*<sup><a href="#sources" class="js-scroll-trigger">1</a></sup>
 
 The distance between those two numbers is a skills gap, and closing it starts with you.
 
@@ -83,5 +83,11 @@ Three entry points to start already today:
 Every one of them is ordinary, each takes just minutes to check, so the first attempt is small enough to learn from and to repeat. Judgement comes from practice, and the practice starts with a task you can finish today.
 
 The skill you build this way is the one the company copies.
+
+## Sources {#sources}
+
+<ol class="source-list">
+  <li id="source-1"><a href="https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow" target="_blank" rel="noopener" title="EY-Parthenon CEO Outlook Survey at EY (opens in new tab)">EY-Parthenon CEO Outlook Survey at EY, October 2026</a></li>
+</ol>
 
 Our [AI Coaching]({% link en/services/ai-coaching.md %}) is built for exactly this. Bring a real task and leave with it done, together with your prompt library, your automations and your own operating manual.

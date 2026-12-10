@@ -47,6 +47,35 @@ _articles/<lang>/<category>/<slug>.md      e.g. _articles/fi/leadership/johtajan
 2. Fill in `date`, `last_modified_at`, `lang_vers` and the flags.
 3. If it is a new category, add the folder, an entry in the `defaults` in `_config.yml`, the visible name in `_data/sitetext.yml` and a page of its own.
 
+**Links in an article:**
+- A link to an **external** resource, such as a study, a research report or an article, opens in a new tab with `target="_blank" rel="noopener"`, so that the tab of the article stays on the article.
+- A link from an article to **another article** of the site opens in a new tab as well. A link to a service page stays in the same tab, it is the CTA of the article.
+- The articles are rendered with kramdown, so the attributes of a markdown link are added with an inline attribute list after the link:
+  ```markdown
+  [AI transformation starts from understanding the opportunity]({% link _articles/en/ai-strategy/ai-transformation-starts-from-understanding-the-opportunity.md %}){: target="_blank" rel="noopener" title="Opens in a new tab"}
+  ```
+- **External links do not sit in the text.** The sentence gets a superscript number and the link itself goes to the source list at the end of the article, just before the closing CTA paragraph. The point is that the reader reads through the article first.
+  - In the text:
+    ```markdown
+    ... the productivity gains are being reinvested in workforce development.<sup><a href="#sources" class="js-scroll-trigger">1</a></sup>
+    ```
+    The class `js-scroll-trigger` makes the number scroll smoothly down to the source list. Every number points to the heading of the list, not to the source itself, because a jump to a single line in the list is hard to follow.
+  - At the end of the article:
+    ```markdown
+    ## Sources {#sources}
+
+    <ol class="source-list">
+      <li id="source-1"><a href="https://www.ey.com/..." target="_blank" rel="noopener" title="EY-Parthenon CEO Outlook Survey at EY (opens in new tab)">EY-Parthenon CEO Outlook Survey at EY, October 2026</a></li>
+    </ol>
+    ```
+  - The heading is "Sources" in English and "Lähteet" in Finnish, and it has the id `sources` in both languages. The list follows the order of appearance in the text, and a source is listed only once even if it is cited several times.
+- The visible source text reads `<study name> at <publisher>, <date>`. It does **not** say "(opens in new tab)", that is only in the tooltip, in the `title` attribute. The publisher is the name of the organisation that published the source, not the domain. The study name is the name of the study or the research, not the name of the publisher, so "Gartner HR Research at Gartner" and not "Gartner at Gartner".
+- The number of a source is a mark of the source, not a link to read. It is not a `content-link` and it keeps the colour of the text, see the `sup a` rule in `_sass/layout/posts/_single-post.scss`.
+- The `rel="noopener"` belongs with every link that has a `target` attribute.
+
+**The JavaScript of the site:**
+- The scripts of the site are in `assets/js/`. A feature of its own gets a file of its own, `spc-<feature>.js`, and the function that sets it up is called from `spc_init()` in `assets/js/spc.js`. The file is loaded in `_layouts/default.html`.
+
 **Category pages:** every category has a page of its own at `/articles/<category>/` and `/en/articles/<category>/`, where the articles of that one category can be skimmed through. The page is the Insights listing, filtered to one category.
 
 - The page file is `articles/<category>/index.md` and `en/articles/<category>/index.md`. The file is thin: the headline, the description and the listing all come from the include.

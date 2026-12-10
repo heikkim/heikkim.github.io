@@ -97,6 +97,25 @@ div.single-post {
         margin-bottom: 2em;
         margin-left: 1em;
       }
+
+      // The number of a source in the text. It is not a link to read,
+      // it is a mark of the source, so it keeps the colour of the text.
+      sup a {
+        color: $body;
+        text-decoration: none;
+      }
+
+      // The list of sources at the end of the article. The space below it
+      // separates the list from the closing CTA paragraph.
+      ol.source-list {
+        max-width: 780px;
+        margin: 1.5em 0 3em;
+        padding-left: 1.5em;
+
+        li {
+          margin-bottom: 0.6em;
+        }
+      }
     }
 
     .related {

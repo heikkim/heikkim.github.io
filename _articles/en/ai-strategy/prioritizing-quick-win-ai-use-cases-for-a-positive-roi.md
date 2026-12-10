@@ -32,9 +32,9 @@ sitemap: true
 
 Quick wins in early AI adoption are very important. It is a way to demonstrate to the employees that AI makes sense for the company.
 
-In case you haven't yet found your AI use cases, check our article [Identifying AI use cases in your company]({% link _articles/en/ai-strategy/identifying-ai-use-cases-in-the-company.md %}) takes the business apart and leaves you with a list of candidates worth investing your attention on.
+In case you haven't yet found your AI use cases, check our article [Identifying AI use cases in your company]({% link _articles/en/ai-strategy/identifying-ai-use-cases-in-the-company.md %}){: target="_blank" rel="noopener" title="Opens in a new tab"} takes the business apart and leaves you with a list of candidates worth investing your attention on.
 
-Only 16% of CEOs say they have clear, real-time visibility on the ROI their AI delivers, and 23% say the gains are absorbed before they reach the bottom line. ([EY-Parthenon CEO Outlook Survey](https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow), October 2026)
+Only 16% of CEOs say they have clear, real-time visibility on the ROI their AI delivers, and 23% say the gains are absorbed before they reach the bottom line.<sup><a href="#sources" class="js-scroll-trigger">1</a></sup>
 
 A quick win use case candidate earns its place when the following four can be checkmarked:
 <ul class="success-list">
@@ -104,5 +104,11 @@ Favor AI use cases you can implement faster. This improves the likelihood to suc
 After comparison, one or two of the candidates usually are obvious. The list also will have many that stay put waiting for learnings from first implementations.
 
 Good thing is you've now a repeatable and expandable framework at your disposal. It creates priority based on analysis anyone can understand rather than loudest voice or authority.
+
+## Sources {#sources}
+
+<ol class="source-list">
+  <li id="source-1"><a href="https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow" target="_blank" rel="noopener" title="EY-Parthenon CEO Outlook Survey at EY (opens in new tab)">EY-Parthenon CEO Outlook Survey at EY, October 2026</a></li>
+</ol>
 
 Our [AI Consulting engagement]({% link en/services/ai-consulting.md %}) builds that prioritised list with the teams who do the work. It also writes the business case with the costs and the benefits on the same page.

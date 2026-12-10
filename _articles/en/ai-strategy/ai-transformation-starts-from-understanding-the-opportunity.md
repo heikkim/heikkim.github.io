@@ -31,7 +31,7 @@ sitemap: true
 
 ## AI transformation requires deliberation
 
-Almost half of European SMEs already use AI. The European Commission asked them how. The answer was *"mostly in a limited and experimental way"*. ([Eurobarometer](https://employment-social-affairs.ec.europa.eu/news/growing-use-ai-european-companies-2026-10-14_en), October 2026)
+Almost half of European SMEs already use AI. The European Commission asked them how. The answer was *"mostly in a limited and experimental way"*.<sup><a href="#sources" class="js-scroll-trigger">1</a></sup>
 
 Limited and experimental is what it looks like from the inside. A few employee has been bought an AI tool license, and half of those' trial that has not been extended. There's hallway talk about a colleague in the sales team who is quietly using AI to write first drafts. The general conception **seems to be** that AI matters. There has been no discussions about what actually should change in the way business is done as a result of utilising AI tools.
 
@@ -64,7 +64,7 @@ When you know how the work should optimally be carried out and what's out there,
 
 Contra this with starting from the tools instead. Something predictable happens. Every team solves the problem in front of them, so licenses spread and experiments multiply, each one reasonable on its own, but fails to create AI utilisation benefits at scale.
 
-More often than not, the problem is ownership. In a July 2026 survey of 297 CHROs, *"78% of leaders have no alignment on where AI creates value"* ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity)). With every team building its own version of AI use, the company ends up busy with tools in every corner, and it becomes hard to say what it gained as a business.
+More often than not, the problem is ownership. In a July 2026 survey of 297 CHROs, *"78% of leaders have no alignment on where AI creates value"*<sup><a href="#sources" class="js-scroll-trigger">2</a></sup>. With every team building its own version of AI use, the company ends up busy with tools in every corner, and it becomes hard to say what it gained as a business.
 
 To succeed, a leader who is accountable for the results and who understands the big picture is utmost necessary. Otherwise your AI transformation will run slow, or stifle out completely.
 
@@ -85,5 +85,12 @@ What the last two have in common is that you can point at them at the end of the
 ## Undarstanding first, tools later
 
 The order matters more than the speed. Setting priorities at the leadership level stops the organisation working on its own problem. Priorities set once and understood everywhere beat every team working in its own silo.
+
+## Sources {#sources}
+
+<ol class="source-list">
+  <li id="source-1"><a href="https://employment-social-affairs.ec.europa.eu/news/growing-use-ai-european-companies-2026-10-14_en" target="_blank" rel="noopener" title="Eurobarometer at European Commission (opens in new tab)">Eurobarometer at European Commission, October 2026</a></li>
+  <li id="source-2"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity" target="_blank" rel="noopener" title="Gartner HR Research at Gartner (opens in new tab)">Gartner HR Research at Gartner, October 2026</a></li>
+</ol>
 
 Our [AI Consulting engagement]({% link en/services/ai-consulting.md %}) begins with a no-commitment conversation about where AI would change the outcome in your company.

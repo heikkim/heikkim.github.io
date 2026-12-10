@@ -32,7 +32,7 @@ sitemap: true
 
 The AI productivity puzzle is yet to be solved.
 
-*"Ninety-seven percent of organisations cannot reach their cost savings goals through productivity alone."* ([Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity), October 2026). This is contrasted by strong belief in AI, as four out of every five board professionals *"expect AI will deliver productivity and cost savings."*
+*"Ninety-seven percent of organisations cannot reach their cost savings goals through productivity alone."*<sup><a href="#sources" class="js-scroll-trigger">1</a></sup>. This is contrasted by strong belief in AI, as four out of every five board professionals *"expect AI will deliver productivity and cost savings."*
 
 The story really short is that **AI has the potential to increase productivity**. The benefits of AI become tangible when the work being carried out actually changes for the better. It all starts with naming one place in your business where the change would matter, and then repeating this discovery. What you want in practice is a concrete list of AI use cases where value can be uncovered. 
 
@@ -69,7 +69,7 @@ There are a few common failure modes that cause the initiative to stall and the 
 
 **The data readiness is simply not there.** The use case looks clean and obvious, but the customer history is in a legacy tool, the numbers needed arrive sporadically by email on Tuesday and by Whatsapp on Friday, and some weeks not at all. The pilot dies on the get-go.
 
-**The process itself is the problem.** Half of CEOs (50%) name AI technologies as the single largest contributor to productivity gains over the past 12 months, just ahead of business process redesign at 46%. ([EY-Parthenon CEO Outlook Survey](https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow), October 2026) The two numbers are in close proximity, and the second one is the one companies skip. AI transformation is a fundamental change in how the work gets done. 
+**The process itself is the problem.** Half of CEOs (50%) name AI technologies as the single largest contributor to productivity gains over the past 12 months, just ahead of business process redesign at 46%.<sup><a href="#sources" class="js-scroll-trigger">2</a></sup> The two numbers are in close proximity, and the second one is the one companies skip. AI transformation is a fundamental change in how the work gets done. 
 
 Point a model at a process that was never questioned and you get the same process, **maybe** running faster. **Sometimes the right decision is to re-design!**
 
@@ -91,6 +91,13 @@ Expect the emotional part, and give it room. The people closest to the work have
 
 A pilot that ends without a solid decision teaches the company that AI was a waste of effort. Defining decision-making criteria upfront ensures you will be deciding about continuation promptly. That way you don't need to later fix cultural issues around AI use.
 
+## Sources {#sources}
+
+<ol class="source-list">
+  <li id="source-1"><a href="https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity" target="_blank" rel="noopener" title="Gartner HR Research at Gartner (opens in new tab)">Gartner HR Research at Gartner, October 2026</a></li>
+  <li id="source-2"><a href="https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow" target="_blank" rel="noopener" title="EY-Parthenon CEO Outlook Survey at EY (opens in new tab)">EY-Parthenon CEO Outlook Survey at EY, October 2026</a></li>
+</ol>
+
 Our [AI Consulting engagement]({% link en/services/ai-consulting.md %}) is a way to uncover your company's prioritised AI use case list. It is done with the teams that carry out the actual work, extending, when requred, in getting those critical first AI use cases in to production.
 
-This article is the second part of a series on Getting Moving with AI. For the first part, discussing how AI is a moving target and how to start, see: [AI transformation starts from understanding the opportunity]({% link _articles/en/ai-strategy/ai-transformation-starts-from-understanding-the-opportunity.md %}).
+This article is the second part of a series on Getting Moving with AI. For the first part, discussing how AI is a moving target and how to start, see: [AI transformation starts from understanding the opportunity]({% link _articles/en/ai-strategy/ai-transformation-starts-from-understanding-the-opportunity.md %}){: target="_blank" rel="noopener" title="Opens in a new tab"}.
