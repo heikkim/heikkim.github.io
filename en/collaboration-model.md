@@ -10,8 +10,8 @@ meta_description: "Simple collaboration models for SMEs: an ongoing fractional A
   <h1>Collaboration Model</h1>
   <h5>Clarity, transparency, no surprises.</h5>
   <p>
-    Every collaboration starts with a brief, no-commitment discovery call. After it you know exactly which model
-    fits, what it takes and what you get before you commit to anything.
+    Every collaboration starts with a brief, no-commitment discovery call. After it you know which service
+    fits your need.
   </p>
 </section>
 
@@ -35,7 +35,7 @@ meta_description: "Simple collaboration models for SMEs: an ongoing fractional A
     <div class="col-lg-4">
       <div class="collaboration-card bg-ligr-ld-d_h">
         <h5 class="text-secondary">#2 AI Coaching</h5>
-        <p class="basis">1 to 4 week program</p>
+        <p class="basis">2 to 6 week program</p>
         <p class="detail">One program for the whole period, confirmed after the discovery call.</p>
         <ul class="success-list">
           <li>One-to-one, live, on your own work</li>

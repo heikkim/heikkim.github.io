@@ -11,7 +11,7 @@ meta_description: "Selkeät yhteistyömallit PK-yrityksille: jatkuva fractional 
     <h1>Yhteistyömalli</h1>
     <p>Selkeästi, ilman yllätyksiä.</p>
     <p>
-      Jokainen yhteistyö alkaa lyhyellä kartoituskeskustelulla, jonka avulla nähdään, mikä palvelu tarpeeseenne parhaiten istuu. Opimme myös, jos mikään palveluista ei istukaan tarpeeseenne ja etsittekin muuta palvelua.
+      Jokainen yhteistyö alkaa lyhyellä kartoituskeskustelulla. Keskustelussa tunnistetaan tarpeeseenne sopiva palvelu.
     </p>
   </section>
 
@@ -27,7 +27,7 @@ meta_description: "Selkeät yhteistyömallit PK-yrityksille: jatkuva fractional 
           <li>Osana yrityksen johtoryhmää</li>
           <li>Strategia, käytännöt ja toteutus</li>
           <li>Roadmap, AI-käytänteet ja hallitusraportointi</li>
-          <li>Arvioidaan joka kvartaali, ensimmäisen kuukauden jälkeen 30 päivän irtisanomisaika</li>
+          <li>Jatkuva arvontuoton arviointi. Tyytyväisyys&shy;takuu: 1. kk jälkeen irtisanomisaika 1pv</li>
         </ul>
         <a class="content-link" href="/services/fractional-ai-leadership.html">Lue lisää Fractional AI Leadership -palvelusta</a>
         </div>
@@ -35,7 +35,7 @@ meta_description: "Selkeät yhteistyömallit PK-yrityksille: jatkuva fractional 
       <div class="col-lg-4">
         <div class="collaboration-card bg-ligr-ld-d_h">
           <h5 class="text-secondary">#2 AI-valmennus</h5>
-          <p class="basis">1-4 viikon ohjelma</p>
+          <p class="basis">2-6 viikon ohjelma</p>
           <p class="detail">Yksi ohjelma koko jaksolle, vahvistetaan kartoituskeskustelun jälkeen.</p>
           <ul class="success-list">
             <li>Henkkoht valmennus, kohteena oma työsi</li>
