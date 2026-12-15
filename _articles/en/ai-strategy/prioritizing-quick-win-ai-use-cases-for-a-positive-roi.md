@@ -14,8 +14,8 @@ reading_time: 4
 cta_btn: Start prioritising your AI use cases
 cta-header: "Start a conversation."
 cta_teaser: (Or did the article provoke an opinion?)
-hero_image: &hero "/assets/img/posts/stardust-field_1600x900.jpg"
-hero_image_alt: &hero_alt A bright point glowing in a field of scattered particles
+hero_image: &hero "/assets/img/posts/exec-man-looking-papers-deciding.jpeg"
+hero_image_alt: &hero_alt Executive (man) looking papers on table, deciding
 hero_image_subtext: Quick wins in the beginning are also strategically beneficial.
 meta_og_image: *hero
 meta_og_image_alt: *hero_alt

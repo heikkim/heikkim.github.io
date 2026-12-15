@@ -15,9 +15,9 @@ reading_time: 4
 cta_btn: Aloita keskustelu tekoälymahdollisuuksista
 cta-header: "Aloita keskustelu."
 cta_teaser: (Tai herättikö artikkeli ajatuksia?)
-hero_image: &hero "/assets/img/posts/galaxy-equilibrium_1600x900.jpg"
-hero_image_alt: &hero_alt Kaukainen tähti, kuvaten mahdollisuutta.
-hero_image_subtext: Tekoälymuutos on pitkälti kartoittamatonta maastoa.
+hero_image: &hero "/assets/img/posts/exec-looking-out-to-shore-dawn.jpeg"
+hero_image_alt: &hero_alt Johtaja katselee kohti rantaa aamunkoitteessa
+hero_image_subtext: Tekoälymuutos vaatii harkintaa.
 meta_og_image: *hero
 meta_og_image_alt: *hero_alt
 list_image: *hero

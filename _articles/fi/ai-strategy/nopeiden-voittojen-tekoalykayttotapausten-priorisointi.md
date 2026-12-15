@@ -14,8 +14,8 @@ reading_time: 3.5
 cta_btn: Aloita tekoälykäyttötapausten priorisointi
 cta-header: "Aloita keskustelu."
 cta_teaser: (Tai herättikö artikkeli ajatuksia?)
-hero_image: &hero "/assets/img/posts/stardust-field_1600x900.jpg"
-hero_image_alt: &hero_alt Kirkas piste hajanaisten hiukkasten kentässä
+hero_image: &hero "/assets/img/posts/exec-man-looking-papers-deciding.jpeg"
+hero_image_alt: &hero_alt Johtaja (mies) katsoo pöydällä olevia papereita ja tekee päätöksen
 hero_image_subtext: Nopeat onnistumiset alussa ovat myös strategisesti hyödyllisiä.
 meta_og_image: *hero
 meta_og_image_alt: *hero_alt

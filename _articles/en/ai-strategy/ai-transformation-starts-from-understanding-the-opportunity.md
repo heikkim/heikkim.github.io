@@ -15,9 +15,9 @@ reading_time: 4
 cta_btn: Talk through your AI opportunity
 cta-header: "Start a conversation."
 cta_teaser: (Or did the article provoke an opinion?)
-hero_image: &hero "/assets/img/posts/galaxy-equilibrium_1600x900.jpg"
-hero_image_alt: &hero_alt A distant star depicting an opportunity
-hero_image_subtext: AI transformation is mostly an uncharted territory.
+hero_image: &hero "/assets/img/posts/exec-looking-out-to-shore-dawn.jpeg"
+hero_image_alt: &hero_alt An executive looking out to the shore during dawn
+hero_image_subtext: AI transformation requires deliberation.
 meta_og_image: *hero
 meta_og_image_alt: *hero_alt
 list_image: *hero

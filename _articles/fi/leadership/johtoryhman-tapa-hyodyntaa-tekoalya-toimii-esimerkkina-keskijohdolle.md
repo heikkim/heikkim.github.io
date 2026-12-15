@@ -14,7 +14,7 @@ reading_time: 3
 cta_btn: Keskustellaan tekoälyjohtamisesta
 cta-header: "Aloita keskustelu."
 cta_teaser: (Tai herättikö artikkeli ajatuksia?)
-hero_image: &hero "/assets/img/posts/frozen-summit_1600x900.jpg"
+hero_image: &hero "/assets/img/posts/mountaintop-glowing-path.jpeg"
 hero_image_alt: &hero_alt Vuoristono vaalein viivoin piirrettynä, yksi huippu muiden yllä
 hero_image_subtext: Tekoälyn käytön vaatimustaso asetetaan huipulta.
 meta_og_image: *hero

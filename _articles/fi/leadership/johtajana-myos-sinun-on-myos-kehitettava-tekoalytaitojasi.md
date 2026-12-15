@@ -15,7 +15,7 @@ reading_time: 3.5
 cta_btn: Aloita keskustelu tekoälyosaamisesta
 cta-header: "Aloita keskustelu."
 cta_teaser: (Tai herättikö artikkeli ajatuksia?)
-hero_image: &hero "/assets/img/posts/distant-supernova_1600x900.jpg"
+hero_image: &hero "/assets/img/posts/executive-laptop-dark-room.jpeg"
 hero_image_alt: &hero_alt Johtajat ja tekoälytaidot
 hero_image_subtext: Ihmiset odottavat johtajiltaan suuntaa.
 meta_og_image: *hero

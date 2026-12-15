@@ -14,9 +14,9 @@ reading_time: 4.5
 cta_btn: Map which decisions a person makes
 cta-header: "Start a conversation."
 cta_teaser: (Or did the article provoke an opinion?)
-hero_image: &hero "/assets/img/posts/solar-wind_1600x900.jpg"
-hero_image_alt: &hero_alt A bright source sending a fan of beams across a dark field
-hero_image_subtext: Every decision the company makes has a name against it.
+hero_image: &hero "/assets/img/posts/exec-woman-keying-ipad-office.jpeg"
+hero_image_alt: &hero_alt Executive (woman) keying on iPad in office setting
+hero_image_subtext: Every decision the company makes still has a human behind it.
 meta_og_image: *hero
 meta_og_image_alt: *hero_alt
 list_image: *hero

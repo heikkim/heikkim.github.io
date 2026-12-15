@@ -15,7 +15,7 @@ reading_time: 3.5
 cta_btn: Talk through your AI skills
 cta-header: "Start a conversation."
 cta_teaser: (Or did the article provoke an opinion?)
-hero_image: &hero "/assets/img/posts/distant-supernova_1600x900.jpg"
+hero_image: &hero "/assets/img/posts/executive-laptop-dark-room.jpeg"
 hero_image_alt: &hero_alt Leaders and AI skills image
 hero_image_subtext: People look up to their leaders for direction.
 meta_og_image: *hero
@@ -65,7 +65,7 @@ An hour of hands-on work with your own real tasks teaches more than a day of sli
 
 The tools work, and the managers who have tried them know it.
 
-What goes wrong is what happens next. The tools recover lost time, which then gets absorbed into the old way of working. This happens because the question of what else it should go to **never gets asked**. The managers left to work this out alone get no guidance from the leadership and no examples from their peers, which is how a new habit dies quietly.
+Things start to go wrong in the next phase. The tools recover lost time, which then gets absorbed into the old way of working. This happens because the question of what else it should go to **never gets asked**. The managers left to work this out alone get no guidance from the leadership and no examples from their peers, which is how a new habit dies quietly.
 
 This is why a rollout stalls with nobody deciding to stop it. The tool was bought, the licence was paid for, the pilot worked. Opposition plays no part. There is just nobody in the company whose daily practice shows what to do with the extra hour recovered.
 
