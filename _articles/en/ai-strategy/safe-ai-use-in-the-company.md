@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-12-17T06:00:00+02:00
 last_modified_at: 2026-12-17T06:00:00+02:00
-title: "Safe AI use needs common rules before AI is scaled in the company"
-meta_title: "Safe AI use in the company starts with early rule setting"
+headline: "Safe AI use needs common rules before AI is scaled in the company"
+title: "Safe AI use in the company starts with early rule setting"
 meta_description: "49 % of European SMEs name legal uncertainty as a barrier to AI. Set the rules early, train them to people, and name the owner."
 excerpt: >
   Habits around a new AI tool form within few weeks. Rules on tools, data and ownership set before the tools spread give people clear bounds and removes hesitation. The company needs a named person accountable for Safe AI use.
@@ -22,10 +22,10 @@ meta_og_image_alt: *hero_alt
 list_image: *hero
 list_image_alt: *hero_alt
 lang_vers: /articles/ai-strategy/tekoalyn-turvallinen-kaytto-yrityksessa/
-highlighted: false
-published: false
+highlighted: true
+published: true
 visible: true
-sitemap: false
+sitemap: true
 ---
 
 ## The rules that remove hesitation

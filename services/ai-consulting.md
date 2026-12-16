@@ -1,10 +1,9 @@
 ---
 layout: page
-title: "AI-konsultointi yrityksille, hallituksille ja organisaatioille"
 navtype: absolute
 lang: fi
-meta_title: "AI-konsultointi"
-meta_description: "Ratkaisut PK-yritysten tekoäly- ja dataongelmiin. Myös fasilitoidut workshopit ja koulutukset."
+title: "Tekoälykonsultointi yrityksille, johtoryhmille ja hallituksille"
+meta_description: "Ratkaisut PK-yritysten tekoälyn käytön ja datan hyödyntämisen ongelmiin. Myös fasilitoidut workshopit ja koulutukset."
 ---
 {% assign service=site.data.sitetext[page.lang].services.list | where: "sid", "ai-consulting" | first %}
 
@@ -120,7 +119,7 @@ meta_description: "Ratkaisut PK-yritysten tekoäly- ja dataongelmiin. Myös fasi
         <ul>
           <li><strong>Fractional AI Leadership</strong>, kun organisaatio kaipaa tekoälyn kontolleen ottavaa vastuullista johtajaa.
           <br /><a class="content-link" href="/services/fractional-ai-leadership.html">Lue lisää Fractional AI Leadership palvelusta yrityksille</a></li>
-          <li><strong>AI-valmennus</strong>, kun haluat kehittää omaa AI-osaamistasi, kehotteiden rakentamistaitoasi tai automatisoida töitäsi.<br /><a class="content-link" href="/services/ai-coaching.html">Lue lisää johdon ja hallituksen AI-valmennuksesta</a></li>
+          <li><strong>Tekoälyvalmennus</strong>, kun haluat kehittää omaa AI-osaamistasi, kehotteiden rakentamistaitoasi tai automatisoida töitäsi.<br /><a class="content-link" href="/services/ai-coaching.html">Lue lisää johdon ja hallituksen tekoälyvalmennuksesta</a></li>
         </ul>
       </div>
     </div>

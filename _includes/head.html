@@ -23,7 +23,7 @@
   
   <link rel="canonical" href="{{ page.url | absolute_url }}" />
   <link rel="describedby" href="{{ "/llms.txt" | absolute_url }}">
-  <title>{% if page.meta_title %}{{ page.meta_title }}{% else %}{{ site.title }}{% endif %}</title>
+  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
 
   <link rel="icon" type="image/png" sizes="32x32" href="{{ "/favicon-32x32.png" | absolute_url }}">
   <link rel="icon" type="image/png" sizes="16x16" href="{{ "/favicon-16x16.png" | absolute_url }}">
@@ -33,7 +33,7 @@
 
   {% include head-link-alternate.html %}
 
-  <meta property="og:title" content="{% if page.meta_title %}{{ page.meta_title }}{% else %}{{ site.title }}{% endif %}" />
+  <meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}" />
   <meta property="og:description" content="{{ page.meta_description | default: site.description }}" />
   <meta property="og:image" content="{{ "/assets/img/logo_300x300_bgblack.png" | absolute_url }}" />
   <meta property="og:image:alt" content="{% if page.meta_og_image_alt %}{{ page.meta_og_image_alt }}{% else %}{{ site.title }}{% endif %}" />

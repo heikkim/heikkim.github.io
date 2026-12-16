@@ -57,9 +57,9 @@ fi: &DEFAULT_FI
       subnav:
         - title: "#1 Fractional AI Leadership"
           url: /services/fractional-ai-leadership.html
-        - title: "#2 AI-valmennus"
+        - title: "#2 Tekoälyvalmennus"
           url: /services/ai-coaching.html
-        - title: "#3 AI-konsultointi"
+        - title: "#3 Tekoälykonsultointi"
           url: /services/ai-consulting.html
 #    - title: "Portfolio"
 #      section: portfolio

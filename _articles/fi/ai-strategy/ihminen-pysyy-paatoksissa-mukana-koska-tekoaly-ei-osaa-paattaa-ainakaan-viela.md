@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-12-10T06:00:00+02:00
 last_modified_at: 2026-12-10T06:00:00+02:00
-title: "Ihminen pysyy päätöksissä mukana, koska tekoäly ei osaa päättää (ainakaan vielä)"
-meta_title: "Jokaisen seurauksia kantavan tekoälypäätöksen takana on ihminen"
+headline: "Ihminen pysyy päätöksissä mukana, koska tekoäly ei osaa päättää (ainakaan vielä)"
+title: "Jokaisen seurauksia kantavan tekoälypäätöksen takana on ihminen"
 meta_description: "90 % tekoälyä käyttävistä yrityksistä pitää päätökset ihmisen käsissä. Vain 2 % on automatisoinut päätökset kokonaan. Ihminen pysyy päätöksenteossa mukana, ainakin toistaiseksi."
 excerpt: >
   Agentti vie tehtävän alusta loppuun, kirjoittaa ohjelmiston, ja testaa lopputuloksen. Päätökset rahankäytöstä, hankinnoista tai työsuhteeseen liittyen tekee vielä pidempään ihminen. EU:n tekoälyasetus luokittelee rekrytoinnissa ja työntekijöiden johtamisessa käytettävät työkalut korkean riskin kohteiksi.

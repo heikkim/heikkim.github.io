@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-12-10T06:00:00+02:00
 last_modified_at: 2026-12-10T06:00:00+02:00
-title: "Human is firmly in the loop for now since AI can't decide (at least yet)"
-meta_title: "A human is in the loop on every AI decision that carries consequences"
+headline: "Human is firmly in the loop for now since AI can't decide (at least yet)"
+title: "A human is in the loop on every AI decision that carries consequences"
 meta_description: "90% of the companies that use AI keep a person in charge of decisions. Only 2% have automated fully. Humans are steadily part of the loop, at least for now."
 excerpt: >
   An agent can take a task end to end, write the software it runs on and test the result. A decision that moves money, commits to a purchase or affects someone's job is still made by a person. The EU AI Act puts the tools used in hiring and in managing workers in its high-risk tier.

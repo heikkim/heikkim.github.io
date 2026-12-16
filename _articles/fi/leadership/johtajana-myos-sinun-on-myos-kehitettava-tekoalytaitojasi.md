@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-11-12T09:00:00+02:00
 last_modified_at: 2026-11-12T09:00:00+02:00
-title: "Johtajana myös sinun on kehitettävä tekoälytaitojasi"
-meta_title: "Omat tekoälytaitosi määrittävät, mitä yrityksesi saavuttaa. Kehitä siis myös omia tekoälytaitojasi."
+headline: "Johtajana myös sinun on kehitettävä tekoälytaitojasi"
+title: "Omat tekoälytaitosi määrittävät, mitä yrityksesi saavuttaa. Kehitä siis myös omia tekoälytaitojasi."
 meta_description: "80 % toimitusjohtajista arvioi tekoälyn muuttavan rooleja enemmän kuin henkilöstömäärää. Vain 15 % investoi hyödyt takaisin ihmisiin. Myös johdon tekoälytaidoilla on väliä."
 #                  |<- character 1                                                                                                            character 140 ->|
 excerpt: >

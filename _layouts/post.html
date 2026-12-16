@@ -5,14 +5,14 @@ layout: default
   The layout of a single post.
 
   Everything the post needs comes from its own front matter:
-    title             the headline
+    headline          the headline of the article, the visible title
     hero_image        the main visual
     hero_image_alt    main visual alt text
     list_image        listing page visual
     list_image_alt    listing page alt text
     quote             the pull quote
     highlighted       true puts the post on the homepage carousel
-    meta_title        overrides the <title> of the page
+    title             overrides the <title> of the page
     meta_description  overrides the meta description of the page
     TODO: THIS LIST IS NOT COMPREHENSIVE. CHECK A POST FRONTMATTER AND UPDATE THIS LIST.
 {% endcomment %}
@@ -56,7 +56,7 @@ layout: default
   <section id="post" class="content-narrow">
     <article class="main">
       <div class="article-head">
-        <h1>{{ page.title }}{% include /post/_draft-badge.html %}</h1>
+        <h1>{{ page.headline }}{% include /post/_draft-badge.html %}</h1>
         <p class="post-meta">
           <span class="categories">{{ postCatLinks }}</span>
           {% if page.reading_time %}
@@ -106,7 +106,7 @@ layout: default
             {% for post in related %}
               {% if post.url != page.url %} 
               <li>
-                <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+                <a href="{{ post.url | relative_url }}">{{ post.headline }}</a>
                 <span class="date">{{ post.date | date: postsText.date-format }}</span>
               </li>
               {% endif %}
@@ -126,7 +126,7 @@ layout: default
   {% assign currentPostIndex = -1 %}
   {% for _p in sitePosts %}
     {% if _p.date == page.date %}
-      {% if _p.title == page.title %}
+      {% if _p.headline == page.headline %}
         {% assign currentPostIndex = forloop.index0 %}
       {% endif %}
     {% endif %}

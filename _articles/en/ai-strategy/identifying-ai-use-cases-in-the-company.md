@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-11-25T06:00:00+02:00
 last_modified_at: 2026-11-25T06:00:00+02:00
-title: "Identifying AI use cases in your company"
-meta_title: "Make AI transformation pay off in your company, one use case at a time"
+headline: "Identifying AI use cases in your company"
+title: "Make AI transformation pay off in your company, one use case at a time"
 meta_description: "AI productivity gains come from use cases, not from AI everywhere. Find the ones worth doing, avoid what stalls most programmes, and make the first stick."
 excerpt: >
   AI carries real productivity potential. It is a set of business use cases where value can be uncovered. The work is finding them, prioritizing with care, and making the first one stick.

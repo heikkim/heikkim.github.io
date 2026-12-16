@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-11-18T09:00:00+02:00
 last_modified_at: 2026-11-18T09:00:00+02:00
-title: "AI transformation starts with understanding the opportunity"
-meta_title: "AI transformation starts with the opportunity, and the tools follow"
+headline: "AI transformation starts with understanding the opportunity"
+title: "AI transformation starts with the opportunity, and the tools follow"
 meta_description: "Start with where AI pays off in your business. Set goals the team can act on, own the answer, and let the tool choice follow from it."
 #                  |<- character 1                                                                                                            character 140 ->|
 excerpt: >

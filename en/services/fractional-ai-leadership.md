@@ -1,9 +1,8 @@
 ---
 layout: page
-title: "Interim AI Director / Head of AI / Chief AI Officer for Companies and Organisations"
 navtype: absolute
 lang: en
-meta_title: "Fractional AI Leadership"
+title: "Fractional AI Leadership: AI Director / Head of AI / Chief AI Officer"
 meta_description: "Senior AI strategy, governance and hands-on execution for SMEs and their boards without the overhead of a full-time executive."
 ---
 {% assign service=site.data.sitetext[page.lang].services.list | where: "sid", "fractional-ai-leadership" | first %}

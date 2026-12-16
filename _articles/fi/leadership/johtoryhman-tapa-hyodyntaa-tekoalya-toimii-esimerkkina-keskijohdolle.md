@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-12-05T05:00:00+02:00
 last_modified_at: 2026-12-05T05:00:00+02:00
-title: "Johtoryhmän tapa hyödyntää tekoälyä toimii esimerkkinä keskijohdolle"
-meta_title: "Keskijohto omaksuu mallin tekoälyn käyttöön johtoryhmältä."
+headline: "Johtoryhmän tapa hyödyntää tekoälyä toimii esimerkkinä keskijohdolle"
+title: "Keskijohto omaksuu mallin tekoälyn käyttöön johtoryhmältä."
 meta_description: "Keskijohto lukee tilannetta tarkasti. Ylimmän johden tapa hyödyntää tekoälyä,asettaa riman koko organisaatiolle. Näin nostat vaatimustasoa."
 excerpt: >
   Tekoälymuutos on agendalla ja suunnitelmat löytyvät, mutta puolen vuoden päästä yrityksen toimintatavoissa ei muutosta näy. Keskijohto lukee tilannetta tarkasti. Ylin johto asettaa vaatimustason tekoälyn hyödyntämiselle.

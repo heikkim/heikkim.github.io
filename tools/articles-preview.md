@@ -3,7 +3,7 @@ layout: page
 navtype: absolute
 lang: fi
 permalink: /tools/articles-preview/
-meta_title: "Artikkeleiden esikatselu"
+title: "Artikkeleiden esikatselu"
 meta_description: "Artikkeleita ilman päiväystä."
 published: false
 sitemap: false

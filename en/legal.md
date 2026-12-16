@@ -1,7 +1,7 @@
 ---
 layout: legal
 lang: en
-meta_title: Privacy Policy
+title: Privacy Policy
 meta_description: StrongPoint Consulting policy for utilising personal information on the website.
 ---
 ## PRIVACY POLICY

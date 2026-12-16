@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-11-25T06:00:00+02:00
 last_modified_at: 2026-11-25T06:00:00+02:00
-title: "Tekoälyn käyttötapausten tunnistaminen yrityksessä"
-meta_title: "Tunnista tekoälyn käyttötapaukset ja lisää yrityksesi arvoa ne toteuttamalla"
+headline: "Tekoälyn käyttötapausten tunnistaminen yrityksessä"
+title: "Tunnista tekoälyn käyttötapaukset ja lisää yrityksesi arvoa ne toteuttamalla"
 meta_description: "Tekoälyn tuottama arvo syntyy konkreettisista käyttötapauksista. Näin tunnistat ne, vältät karikot ja juurrutat ensimmäiset kokeilut arkeen."
 excerpt: >
   Tekoälyssä piilee mahdollisuus kasvattaa tuottavuutta. Tuottavuus saadaan kasvuun löytämällä merkitykselliset käyttötapaukset, priorisoimalla ne huolella ja varmistamalla, että ensimmäiset toteutukset jäävät pysyväksi osaksi yrityksen arkea.

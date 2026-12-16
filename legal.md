@@ -1,8 +1,7 @@
 ---
 layout: legal
-title: Tietosuojaseloste
 lang: fi
-meta_title: Tietosuojaseloste
+title: Tietosuojaseloste
 meta_description: Näin StrongPoint Consulting kerää, käyttää ja jakaa henkilötietoja sivustollaan.
 ---
 ## TIETOSUOJASELOSTE

@@ -1,9 +1,8 @@
 ---
 layout: page
-title: "Collaboration Model"
 navtype: absolute
 lang: en
-meta_title: "Collaboration Model"
+title: "Collaboration Model"
 meta_description: "Simple collaboration models for SMEs: an ongoing fractional AI Leadership engagement, a one-to-four week AI coaching program, and project-based AI consulting."
 ---
 <section class="page-hero">

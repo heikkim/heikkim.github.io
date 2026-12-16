@@ -1,10 +1,9 @@
 ---
 layout: page
-title: "AI Coaching for Senior Leaders and Board Members"
 navtype: absolute
 lang: en
-meta_title: "AI Coaching"
-meta_description: "One-to-one, hands-on AI coaching for senior leaders and board members - from occasional user to confident AI power user."
+title: "AI Coaching for Senior Leaders and Board Members"
+meta_description: "One-to-one, hands-on AI coaching for senior leaders and board members, from occasional user to confident AI power user."
 ---
 {% assign service=site.data.sitetext[page.lang].services.list | where: "sid", "ai-coaching" | first %}
 

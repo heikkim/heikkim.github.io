@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-12-02T06:00:00+02:00
 last_modified_at: 2026-12-02T06:00:00+02:00
-title: "Prioritizing quick win AI use cases for a positive ROI"
-meta_title: "Prioritizing quick win AI use cases so the first returns turns positive for the company"
+headline: "Prioritizing quick win AI use cases for a positive ROI"
+title: "Prioritizing quick win AI use cases so the first returns turns positive for the company"
 meta_description: "Four things have to be true before a quick win AI use case can be prioritized. Here is how to test them and put the return up against each other."
 excerpt: >
   Many use cases looks valuable on paper. The ones worth doing first to get quick wins have four things in common. The data is there, current & future costs are known, ownership is achievable, and the outcome links to customer experience.

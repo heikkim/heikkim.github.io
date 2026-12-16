@@ -1,10 +1,9 @@
 ---
 layout: page
-title: "AI Consulting for Companies, Boards and Organisations"
 navtype: absolute
 lang: en
-meta_title: "AI Consulting"
-meta_description: "Specific solutions to specific AI and data problems for SMEs - from opportunity sizing and business cases to vendor selection and execution."
+title: "AI Consulting for Companies, Boards and Organisations"
+meta_description: "Solutions to AI utilization and data problems for SMEs, from opportunity sizing and business cases to facilitated workshops and trainings."
 ---
 {% assign service=site.data.sitetext[page.lang].services.list | where: "sid", "ai-consulting" | first %}
 

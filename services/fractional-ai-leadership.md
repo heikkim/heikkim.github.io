@@ -1,9 +1,8 @@
 ---
 layout: page
-title: "Fractional AI Director / Head of AI / Chief AI Officer yrityksille ja organisaatioille"
 navtype: absolute
 lang: fi
-meta_title: "Fractional AI Leadership"
+title: "Fractional AI Leadership: AI Director / Head of AI / Chief AI Officer"
 meta_description: "Tekoälystrategia, käytännöt ja muutosjohtaminen PK-yrityksille ja organisaatioille."
 ---
 {% assign service=site.data.sitetext[page.lang].services.list | where: "sid", "fractional-ai-leadership" | first %}
@@ -126,8 +125,8 @@ meta_description: "Tekoälystrategia, käytännöt ja muutosjohtaminen PK-yrityk
       <div class="oth-crosslinks">
         <h5>Palveluita eri tarpeisiin</h5>
         <ul>
-          <li><strong>AI-konsultointi</strong>, kun kyseessä on yksittäinen projekti, ratkaistava ongelma tai workshop.<br /><a class="content-link" href="/services/ai-consulting.html">Lue lisää tekoälykonsultoinnista yrityksille ja organisaatioille</a></li>
-          <li><strong>AI-valmennus</strong>, kun haluat kehittää omaa AI-osaamistasi, kehotteiden rakentamistaitoasi tai automatisoida töitäsi.<br /><a class="content-link" href="/services/ai-coaching.html">Lue lisää johdon ja hallituksen AI-valmennuksesta</a></li>
+          <li><strong>Tekoälykonsultointi</strong>, kun kyseessä on yksittäinen projekti, ratkaistava ongelma tai workshop.<br /><a class="content-link" href="/services/ai-consulting.html">Lue lisää tekoälykonsultoinnista yrityksille ja organisaatioille</a></li>
+          <li><strong>Tekoälyvalmennus</strong>, kun haluat kehittää omaa AI-osaamistasi, kehotteiden rakentamistaitoasi tai automatisoida töitäsi.<br /><a class="content-link" href="/services/ai-coaching.html">Lue lisää johdon ja hallituksen tekoälyvalmennuksesta</a></li>
         </ul>
       </div>
     </div>

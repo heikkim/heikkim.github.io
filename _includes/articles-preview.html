@@ -29,9 +29,9 @@
     <div class="carousel articles-preview">
       {% for article in articles %}
       <article class="article-preview" id="article-{{ article.slug }}" data-ispublished="{{ article.published }}">
-        <div class="carousel-slide" style="background-image: url('{{ article.hero_image | relative_url }}');" role="img" aria-label="{{ article.title }}">
+        <div class="carousel-slide" style="background-image: url('{{ article.hero_image | relative_url }}');" role="img" aria-label="{{ article.headline }}">
           <div class="carousel-caption">
-            <h4 class="carousel-title" style="padding-bottom: 0.5em;">{{ article.title }}</h4>
+            <h4 class="carousel-title" style="padding-bottom: 0.5em;">{{ article.headline }}</h4>
             <p class="carousel-excerpt">{{ article.excerpt | strip_html | strip }}</p>
             <a class="btn btn-primary" href="{{ article.url | relative_url }}">{{ articlesText.read-more }}</a>
           </div>

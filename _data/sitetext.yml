@@ -406,7 +406,7 @@ fi: &DEFAULT_FI
               Yhteistyön etenemistä arvioidaan säännöllisesti, ja ensimmäisen kuukauden jälkeen on 30 päivän
               irtisanomisaika. Yhteistyö jatkuu niin kauan kuin asiakkaalla on sille tarve.
       - sid: ai-coaching
-        title: "#2 AI-valmennus"
+        title: "#2 Tekoälyvalmennus"
         brief: ""
         desc: >
           Tekoälyn nopeaan haltuunottoon, tehokkaaseen kehotemuotoiluun (promptaukseen) ja jokapäiväisten automaatioiden rakentamiseen käytännönläheisesti.
@@ -415,7 +415,7 @@ fi: &DEFAULT_FI
           Jos käytät jo tekoälyä päivittäin: Opi ChatGPT-tehokäyttäjäksi, joka hyödyntää tekoälyä strategiatyössä sekä agenteja
           monimutkaisemmissa tehtävissä agenttitaitojen (Agent Skills) avulla.
         url: /services/ai-coaching.html
-        link-text: Lue lisää johdon AI-valmennuksesta
+        link-text: Lue lisää johdon tekoälyvalmennuksesta
         faq:
           - question: "Kenelle valmennus on tarkoitettu?"
             answer: >-
@@ -441,7 +441,7 @@ fi: &DEFAULT_FI
               sähköpostit, asiakaspalautteet ja raportoinnin. Sen jälkeen aika käytetään automatisoimaan tehtäviä, missä
               saadaan paras panostus-tuottosuhde.
       - sid: ai-consulting
-        title: "#3 AI-konsultointi"
+        title: "#3 Tekoälykonsultointi"
         brief: ""
         desc: >
           Yrityksen tekoälymahdollisuuksien ymmärtämiseen, tekoälymuutoksen toteutussuunnitelman luomiseen tai tietyn tekoälyn ja datan tehokkaaseen käyttöön liittyvän 
@@ -451,7 +451,7 @@ fi: &DEFAULT_FI
         url: /services/ai-consulting.html
         link-text: Lue lisää tekoälykonsultoinnista
         faq:
-          - question: "Missä tilanteissa tarvitsemme AI-konsultointia?"
+          - question: "Missä tilanteissa tarvitsemme Tekoälykonsultointia?"
             answer: >-
               Yritykset painivat tyypillisesti jonkin haasteen kanssa, kuten: tekoälymuutoksen saaminen liikkeelle, tekoälyn käyttökohteiden tunnistaminen, päätöksenteko tekoälyinvestoinnista tai tarve fasilitoidulle työpajalle, joka kokoaa eri näkemykset yhteen jäsennellysti.
               Työn laajuus sovitaan kirjallisesti ennen aloitusta.
@@ -464,7 +464,7 @@ fi: &DEFAULT_FI
           - question: "Miten varmistatte, että työ ja tulokset jäävät meille?"
             answer: >-
               Kaikki työ dokumentoidaan huolellisesti. Työ jatkuu saumattomasti ilman katkoksia toimeksiannon päätyttyä.
-          - question: "Miten AI-konsultointihanke lähtee liikkeelle?"
+          - question: "Miten Tekoälykonsultointihanke lähtee liikkeelle?"
             answer: >-
               Aloitamme ongelman ymmärtämisestä. Tekoälytyökalujen käyttöönottosuositukset tulevat myöhemmin perustellusti. Aluksi määritetään ratkaistava ongelma ja mitkä tekijät vaikuttavat lopputulokseen. Sen jälkeen suunnitellaan kokeilu, joka lisää onnistumisen todennäköisyyttä. 
               Toteutus viedään hallitusti ja säännöllisesti mittaamalla läpi.
@@ -491,8 +491,8 @@ fi: &DEFAULT_FI
     - question: "Mikä palvelu on oikea minulle tai yritykselleni?"
       answer: >-
         Yrityksen tekoälymuutos tarvitsee omistajan ja jatkuvuutta, tällöin oikea on <a href="/services/fractional-ai-leadership.html" class="content-link">Fractional AI Leadership</a><br />
-        Kehittyminen tekoälyn tehokäyttäjäksi onnistuu <a href="/services/ai-coaching.html" class="content-link">AI-valmennuksella</a><br /> 
-        Strategian kirkastaminen, yksittäiset data- ja tekoälyongelmat, workshoppien järjestäminen ja koulutukset ratkeavat <a href="/services/ai-consulting.html" class="content-link">AI-konsultoinnilla</a><br />
+        Kehittyminen tekoälyn tehokäyttäjäksi onnistuu <a href="/services/ai-coaching.html" class="content-link">tekoälyvalmennuksella</a><br /> 
+        Strategian kirkastaminen, yksittäiset data- ja tekoälyongelmat, workshoppien järjestäminen ja koulutukset ratkeavat <a href="/services/ai-consulting.html" class="content-link">Tekoälykonsultoinnilla</a><br />
         Kartoituskeskustelu ratkaisee asian. Kerromme myös jos mikään palveluistamme ei sovellu.
     - question: "Mitä Fractional tarkoittaa ja miksi pitäisi olla kiinnostunut?"
       answer: >-
@@ -596,11 +596,10 @@ fi: &DEFAULT_FI
         alt: "English language version of the article"
     back-to-posts: "Listaukseen"
     highlights-title: "Viimeisimmät Näkemykset"
-    text: "Käytännön näkemyksiä tekoälystä, AI-käytännöistä ja muutoksen johtamisesta."
-    index-lead: "Muistiinpanoja tekoälystrategiasta, hallinnasta ja muutoksen johtamisesta PK-yrityksessä."
+    text: "Käytännön näkemyksiä tekoälystä, tekoälykäytännöistä ja muutoksen johtamisesta."
     read-more: "Lue artikkeli"
     related-title: "Aiheeseen liittyvät artikkelit"
-    no-articles: "Ei ole vielä artikkeleita."
+    no-articles: "Artikkeleita ei vielä ole."
     date-format: "%d.%m.%Y"
     # %time% is replaced with the post's reading time
     reading-time: "lukuaika %time% min"

@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-12-02T06:00:00+02:00
 last_modified_at: 2026-12-02T06:00:00+02:00
-title: "Nopeiden voittojen tekoälykäyttötapausten priorisointi"
-meta_title: "Priorisoi nopeiden voittojen tekoälykäyttötapaukset niin, että ensimmäiset tulokset ovat positiivisia"
+headline: "Nopeiden voittojen tekoälykäyttötapausten priorisointi"
+title: "Priorisoi nopeiden voittojen tekoälykäyttötapaukset niin, että ensimmäiset tulokset ovat positiivisia"
 meta_description: "Neljän ehdon on täytyttävä, ennen kuin nopean voiton käyttötapaus voidaan priorisoida. Näin testaat ne ja vertailet hyötyjä toisiinsa."
 excerpt: >
   Moni tekoälykäyttötapaus näyttää hyvältä paperilla. Nopeiden voittojen saavuttamiseksi katso nämä neljä yhteistä piirrettä: data on saatavilla, nykyiset ja tulevat kustannukset ovat tiedossa, omistajuus toteutuu ja lopputulos kytkeytyy asiakkaan saamaan arvoon.
@@ -111,4 +111,4 @@ Tämän työn myötä saat käyttöösi toistettavan ja laajennettavissa olevan 
   <li id="source-1"><a href="https://www.ey.com/en_gl/newsroom/2026/10/ai-drives-productivity-but-ceos-struggle-to-turn-gains-into-grow" target="_blank" rel="noopener" title="EY-Parthenon CEO Outlook Survey at EY (opens in new tab)">EY-Parthenon CEO Outlook Survey at EY, lokakuu 2026</a></li>
 </ol>
 
-[AI-konsultointi -palvelumme]({% link services/ai-consulting.md %}) auttaa rakentamaan priorisoidun tekoälykäyttötapauslistan yhdessä käytännön työtä tekevien tiimien kanssa. Samalla teemme myös business casen, joka auttaa hahmottamaan saatavia hyötyjä.
+[Tekoälykonsultointi -palvelumme]({% link services/ai-consulting.md %}) auttaa rakentamaan priorisoidun tekoälykäyttötapauslistan yhdessä käytännön työtä tekevien tiimien kanssa. Samalla teemme myös business casen, joka auttaa hahmottamaan saatavia hyötyjä.

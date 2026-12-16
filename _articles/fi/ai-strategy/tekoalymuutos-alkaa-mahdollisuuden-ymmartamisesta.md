@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-11-18T09:00:00+02:00
 last_modified_at: 2026-11-18T09:00:00+02:00
-title: "Tekoälymuutos alkaa mahdollisuuden ymmärtämisestä"
-meta_title: "Tekoälymuutos alkaa mahdollisuudesta, työkalut seuraavat perässä"
+headline: "Tekoälymuutos alkaa mahdollisuuden ymmärtämisestä"
+title: "Tekoälymuutos alkaa mahdollisuudesta, työkalut seuraavat perässä"
 meta_description: "Aloita siitä, missä tekoäly tuottaa tuloksia. Aseta konkreettiset tavoitteet tiimille. Ota vastuu lopputuloksesta ja tee työkaluvalinnat tietoisesti."
 #                  |<- character 1                                                                                                            character 140 ->|
 excerpt: >

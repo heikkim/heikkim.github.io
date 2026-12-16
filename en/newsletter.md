@@ -3,7 +3,7 @@ layout: page
 navtype: absolute
 lang: en
 isNewsLetterPage: true
-meta_title: "The AI Newsletter"
+title: "The AI Newsletter"
 meta_description: "Occasional notes on AI strategy, governance and leading the change. No sales pitches, no weekly noise."
 ---
 {% assign curlang = site.languages | where: "code", page.lang | first %}

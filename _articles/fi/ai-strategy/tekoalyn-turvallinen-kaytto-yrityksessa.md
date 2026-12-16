@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-12-17T06:00:00+02:00
 last_modified_at: 2026-12-17T06:00:00+02:00
-title: "Laadi tekoälyn turvallisen käytön säännöt ennen käytön leviämistä yrityksessä"
-meta_title: "Tekoälyn turvallinen käyttö yrityksessä edellyttää turvallisen käytön sääntöjen määrittämisestä, mielellään hyvissä ajoin"
+headline: "Laadi tekoälyn turvallisen käytön säännöt ennen käytön leviämistä yrityksessä"
+title: "Tekoälyn turvallinen käyttö yrityksessä edellyttää turvallisen käytön sääntöjen määrittämisestä, mielellään hyvissä ajoin"
 meta_description: "49 % eurooppalaisista pk-yrityksistä pitää lainsäädännön epäselvyyttä esteenä tekoälyn käytölle. Muodosta turvallisen käytön säännöt ajoissa, kouluta ne henkilöstölle ja nimeä vastuuhenkilö."
 excerpt: >
   Tavat tekoälytyökalujen käytölle muodostuvat jo muutamassa viikossa. Kun työkaluja, tietoja ja vastuita koskevat turvallisen käytön säännöt määritetään ennen tekoälytyökalujen leviämistä, henkilöstö osaa toimia ja epäröinti vähenee. Tekoälyn turvallisella käytöllä on oltava nimetty vastuuhenkilö yrityksessä.
@@ -22,10 +22,10 @@ meta_og_image_alt: *hero_alt
 list_image: *hero
 list_image_alt: *hero_alt
 lang_vers: /en/articles/ai-strategy/safe-ai-use-in-the-company/
-highlighted: false
-published: false
+highlighted: true
+published: true
 visible: true
-sitemap: false
+sitemap: true
 ---
 
 ## Selkeät säännöt poistavat epäröinnin

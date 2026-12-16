@@ -1,10 +1,9 @@
 ---
 layout: page
-title: "AI-valmennus ylemmälle johdolle ja hallituksille"
 navtype: absolute
 lang: fi
-meta_title: "AI-valmennus"
-meta_description: "Henkilökohtaista, käytännönläheistä AI-valmennusta johtajille ja hallitusjäsenille - satunnaisesta käyttäjästä luotettavaksi tekoälyn tehokäyttäjäksi neljässä viikossa."
+title: "Tekoälyvalmennus yrityksen ylimmälle johdolle ja hallituksen jäsenille"
+meta_description: "Henkilökohtaista, käytännönläheistä tekoälyvalmennusta johtajille ja hallitusjäsenille - satunnaisesta käyttäjästä luotettavaksi tekoälyn tehokäyttäjäksi neljässä viikossa."
 ---
 {% assign service=site.data.sitetext[page.lang].services.list | where: "sid", "ai-coaching" | first %}
 
@@ -127,7 +126,7 @@ meta_description: "Henkilökohtaista, käytännönläheistä AI-valmennusta joht
         <ul>
           <li><strong>Fractional AI Leadership</strong>, kun organisaatio kaipaa tekoälyn kontolleen ottavaa vastuullista johtajaa.
           <br /><a class="content-link" href="/services/fractional-ai-leadership.html">Lue lisää Fractional AI Leadership palvelusta yrityksille</a></li>
-          <li><strong>AI-konsultointi</strong>, kun kyseessä on yksittäinen projekti, ratkaistava ongelma tai workshop.
+          <li><strong>Tekoälykonsultointi</strong>, kun kyseessä on yksittäinen projekti, ratkaistava ongelma tai workshop.
           <br /><a class="content-link" href="/services/ai-consulting.html">Lue lisää tekoälykonsultoinnista yrityksille ja organisaatioille</a></li>
         </ul>
       </div>

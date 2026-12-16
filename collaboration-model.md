@@ -1,10 +1,9 @@
 ---
 layout: page
-title: "Yhteistyömalli"
 navtype: absolute
 lang: fi
-meta_title: "Yhteistyömalli"
-meta_description: "Selkeät yhteistyömallit PK-yrityksille: jatkuva fractional AI Director -yhteistyö, 1-4 viikon AI-valmennus ja projektiperusteinen AI-konsultointi."
+title: "Yhteistyömalli"
+meta_description: "Selkeät yhteistyömallit PK-yrityksille: jatkuva fractional AI Director -yhteistyö, johdon tekoälyvalmennukset ja tekoälykonsultointi."
 ---
 <div class="collaboration-page">
   <section class="page-hero">
@@ -34,7 +33,7 @@ meta_description: "Selkeät yhteistyömallit PK-yrityksille: jatkuva fractional 
       </div>
       <div class="col-lg-4">
         <div class="collaboration-card bg-ligr-ld-d_h">
-          <h5 class="text-secondary">#2 AI-valmennus</h5>
+          <h5 class="text-secondary">#2 Tekoälyvalmennus</h5>
           <p class="basis">2-6 viikon ohjelma</p>
           <p class="detail">Yksi ohjelma koko jaksolle, vahvistetaan kartoituskeskustelun jälkeen.</p>
           <ul class="success-list">
@@ -43,12 +42,12 @@ meta_description: "Selkeät yhteistyömallit PK-yrityksille: jatkuva fractional 
             <li>Kehotekirjasto, automaatiot ja agentit</li>
             <li>Henkilökohtainen "AI operating manual"</li>
           </ul>
-          <a class="content-link" href="/services/ai-coaching.html">Lue lisää AI-valmennuksesta</a>
+          <a class="content-link" href="/services/ai-coaching.html">Lue lisää tekoälyvalmennuksesta</a>
         </div>
       </div>
       <div class="col-lg-4">
         <div class="collaboration-card bg-ligr-ld-d_h">
-          <h5 class="text-secondary">#3 AI-konsultointi</h5>
+          <h5 class="text-secondary">#3 Tekoälykonsultointi</h5>
           <p class="basis">Projektiperustainen tai n päivää</p>
           <p class="detail">Kiinteä laajuus pienempiin projekteihin. <br />Päivälaskutus pidempiin toimeksiantoihin.</p>
           <ul class="success-list">
@@ -57,7 +56,7 @@ meta_description: "Selkeät yhteistyömallit PK-yrityksille: jatkuva fractional 
             <li>Fasilitoitu workshop tai koulutus</li>
             <li>Täsmätarpeisiin parhaiten soveltuva palvelu</li>
           </ul>
-          <a class="content-link" href="/services/ai-consulting.html">Lue lisää AI-konsultoinnista</a>
+          <a class="content-link" href="/services/ai-consulting.html">Lue lisää tekoälykonsultoinnista</a>
         </div>
       </div>
     </div>

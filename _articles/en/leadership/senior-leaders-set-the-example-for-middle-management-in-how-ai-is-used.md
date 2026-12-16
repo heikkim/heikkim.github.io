@@ -5,8 +5,8 @@ author: HM
 tags: []
 date: 2026-12-05T05:00:00+02:00
 last_modified_at: 2026-12-05T05:00:00+02:00
-title: "Senior leaders set the example for middle management in how AI is used"
-meta_title: "Middle management looks for an example in AI use from the leadership team."
+headline: "Senior leaders set the example for middle management in how AI is used"
+title: "Middle management looks for an example in AI use from the leadership team."
 meta_description: "Your middle managers are carefully reading the room. What leadership does with AI is the standard your teams copy. Here is how to raise it."
 excerpt: >
   AI transformation is on the agenda and there is a plan, but six months later nothing in the way the company works has changed. The middle managers are reading the room carefully. Senior leaders set the standard for AI adoption.
