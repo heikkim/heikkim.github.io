@@ -15,7 +15,7 @@ reading_time: 3.5
 cta_btn: Talk through your AI skills
 cta-header: "Start a conversation."
 cta_teaser: (Or did the article provoke an opinion?)
-hero_image: &hero "/assets/img/posts/executive-laptop-dark-room.jpeg"
+hero_image: &hero "/assets/img/posts/executive-laptop-dark-room_1600x900.avif"
 hero_image_alt: &hero_alt Leaders and AI skills image
 hero_image_subtext: People look up to their leaders for direction.
 meta_og_image: *hero

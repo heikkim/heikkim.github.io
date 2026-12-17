@@ -14,7 +14,7 @@ reading_time: 4.5
 cta_btn: Avaa keskustelu tekoälyn käyttötapauksista
 cta-header: "Aloita keskustelu."
 cta_teaser: (Tai herättikö artikkeli ajatuksia?)
-hero_image: &hero "/assets/img/posts/use-cases-data-on-table.jpeg"
+hero_image: &hero "/assets/img/posts/use-cases-data-on-table_1600x900.avif"
 hero_image_alt: &hero_alt Käyttötapaukset / datakortit pöydällä
 hero_image_subtext: Tekoälykäyttötapaukset täytyy löytää, jotta ne voi toteuttaa.
 meta_og_image: *hero

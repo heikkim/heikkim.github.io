@@ -14,7 +14,7 @@ reading_time: 4.5
 cta_btn: Set the rules for safe AI use
 cta-header: "Start a conversation."
 cta_teaser: (Or did the article provoke an opinion?)
-hero_image: &hero "/assets/img/posts/two-rails-green-red.jpeg"
+hero_image: &hero "/assets/img/posts/two-rails-green-red_1600x900.avif"
 hero_image_alt: &hero_alt Two train rails, green and red ones
 hero_image_subtext: Clear rules are one way to prevent risks from realizing.
 meta_og_image: *hero

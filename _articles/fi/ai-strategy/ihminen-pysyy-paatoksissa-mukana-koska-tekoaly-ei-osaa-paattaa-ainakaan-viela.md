@@ -14,7 +14,7 @@ reading_time: 4
 cta_btn: Kartoita tekoälypotentiaali päätöksenteossa
 cta-header: "Aloitetaan keskustelu."
 cta_teaser: (Tai herättikö artikkeli ajatuksia?)
-hero_image: &hero "/assets/img/posts/exec-woman-keying-ipad-office.jpeg"
+hero_image: &hero "/assets/img/posts/exec-woman-keying-ipad-office_1600x900.avif"
 hero_image_alt: &hero_alt Johtaja (nainen) näppäilee iPadia toimistossa
 hero_image_subtext: Jokaisen yrityksen tekemän päätöksen takana on yhä ihminen.
 meta_og_image: *hero

@@ -14,7 +14,7 @@ reading_time: 3
 cta_btn: Talk through how you lead with AI
 cta-header: "Start a conversation."
 cta_teaser: (Or did the article provoke an opinion?)
-hero_image: &hero "/assets/img/posts/mountaintop-glowing-path.jpeg"
+hero_image: &hero "/assets/img/posts/mountaintop-glowing-path_1600x900.avif"
 hero_image_alt: &hero_alt A mountain range drawn in thin glowing lines, one peak rising above the rest
 hero_image_subtext: The standard in the room is set at the top.
 meta_og_image: *hero

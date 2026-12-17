@@ -6,7 +6,7 @@ tags: []
 date: 2026-12-17T06:00:00+02:00
 last_modified_at: 2026-12-17T06:00:00+02:00
 headline: "Laadi tekoälyn turvallisen käytön säännöt ennen käytön leviämistä yrityksessä"
-title: "Tekoälyn turvallinen käyttö yrityksessä edellyttää turvallisen käytön sääntöjen määrittämisestä, mielellään hyvissä ajoin"
+title: "Tekoälyn turvallinen käyttö yrityksessä edellyttää turvallisen käytön sääntöjen määrittämistä, mielellään hyvissä ajoin"
 meta_description: "49 % eurooppalaisista pk-yrityksistä pitää lainsäädännön epäselvyyttä esteenä tekoälyn käytölle. Muodosta turvallisen käytön säännöt ajoissa, kouluta ne henkilöstölle ja nimeä vastuuhenkilö."
 excerpt: >
   Tavat tekoälytyökalujen käytölle muodostuvat jo muutamassa viikossa. Kun työkaluja, tietoja ja vastuita koskevat turvallisen käytön säännöt määritetään ennen tekoälytyökalujen leviämistä, henkilöstö osaa toimia ja epäröinti vähenee. Tekoälyn turvallisella käytöllä on oltava nimetty vastuuhenkilö yrityksessä.
@@ -14,7 +14,7 @@ reading_time: 4
 cta_btn: Määritä turvallisen käytön säännöt tekoälylle
 cta-header: "Aloitetaan keskustelu."
 cta_teaser: (Tai herättikö artikkeli ajatuksia?)
-hero_image: &hero "/assets/img/posts/two-rails-green-red.jpeg"
+hero_image: &hero "/assets/img/posts/two-rails-green-red_1600x900.avif"
 hero_image_alt: &hero_alt Kaksi junanraidetta, vihreä ja punainen
 hero_image_subtext: Turvallisen käytön säännöt estävät riskejä toteutumasta.
 meta_og_image: *hero

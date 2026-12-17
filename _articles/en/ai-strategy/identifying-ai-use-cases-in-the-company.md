@@ -14,7 +14,7 @@ reading_time: 4.5
 cta_btn: Start uncovering your AI use cases
 cta-header: "Start a conversation."
 cta_teaser: (Or did the article provoke an opinion?)
-hero_image: &hero "/assets/img/posts/use-cases-data-on-table.jpeg"
+hero_image: &hero "/assets/img/posts/use-cases-data-on-table_1600x900.avif"
 hero_image_alt: &hero_alt Use cases / data cards on the table
 hero_image_subtext: AI use cases need to be found before they can be implemented
 meta_og_image: *hero
