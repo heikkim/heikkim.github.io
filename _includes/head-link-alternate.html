@@ -13,8 +13,17 @@ This exact logic is also in lang-chooser.html!
             {%- assign href = language.url -%}
         {%- endif -%}
 
-        {%- if page.layout == "post" -%}
-            {% comment %} The page is an article {% endcomment %}
+        {%- if page.lang_vers != null and page.lang_vers != "" -%}
+            {%- comment %}
+            A page carries the full URL of its other language version in the
+            "lang_vers" front matter key. An article points at its counterpart
+            in the other language, the newsletter pages at the newsletter info
+            page of that language, because the issues are in English only.
+            {% endcomment %}
+            {%- assign href = page.lang_vers -%}
+            {%- assign OTHER_LANG = language -%}
+        {%- elsif page.layout == "post" or page.layout == "newsletter" -%}
+            {% comment %} The page is an article or a newsletter issue {% endcomment %}
 
             {% if curlang.code == "fi" %} 
                 {%- assign href = "/en/"  -%}
@@ -22,13 +31,16 @@ This exact logic is also in lang-chooser.html!
                 {%- assign href = "/fi/"  -%}
             {% endif %}
 
-            {%- if page.lang_vers != null and page.lang_vers != "" -%}
-                {% comment %}
-                An article carries the full URL of its other language version in
-                the "lang_vers" front matter key.
+            {%- if page.layout == "newsletter" -%}
+                {%- comment %}
+                The newsletter issues are in English only, so the other language
+                gets the newsletter info page of that language.
                 {% endcomment %}
-                {%- assign href = page.lang_vers -%}
-                {%- assign OTHER_LANG = language -%}
+                {%- if curlang.code == "fi" -%}
+                    {%- assign href = "/en/newsletter.html" -%}
+                {%- else -%}
+                    {%- assign href = "/newsletter.html" -%}
+                {%- endif -%}
             {%- else -%}
                 {% comment %} If no language version, language switch leads to article listing. {% endcomment %}
                 {%- assign href = href | append: "articles" |  replace_first: "/fi/", "/" -%}

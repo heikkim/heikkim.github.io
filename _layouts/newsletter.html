@@ -1,0 +1,65 @@
+---
+layout: default
+---
+{% comment %}
+  The layout of a single newsletter issue.
+
+  The issue itself comes from its own front matter:
+  title the headline of the issue, the visible title
+  date the date of the issue
+
+  The list of the published issues is at /en/newsletters/.
+{% endcomment %}
+{%- assign curlang = site.languages | where: "code", page.lang | first -%}
+{%- assign newslettersText = site.data.sitetext.newsletters -%}
+{%- if curlang.locale and curlang.locale != "" and curlang.locale != nil -%}
+  {%- assign newslettersText = site.data.sitetext[curlang.locale].newsletters -%}
+{%- endif -%}
+{%- assign newsletterText = site.data.sitetext.newsletter -%}
+{%- if curlang.locale and curlang.locale != "" and curlang.locale != nil -%}
+  {%- assign newsletterText = site.data.sitetext[curlang.locale].newsletter -%}
+{%- endif -%}
+
+{%- assign author = site.data.authors.list | where: "initials", page.author | first -%}
+
+{% include nav.html lang=page.lang navtype=page.navtype %}
+
+<div class="container single-post" id="single-page-container">
+  <section id="post" class="content-narrow">
+    <article class="main newsletter-issue">
+      <div class="article-head">
+        <h1>{{ page.title }}</h1>
+
+        <div class="post-meta bottom-border">
+          <img src="/assets/img/headshot_sq-micro.jpg" class="author" />
+          <span class="author">
+            {{ author.name }}</span><br/>
+          <time class="date" datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: newslettersText.date-format }}</time>
+        </div>
+      </div>
+
+      <div class="article-body">
+        <div style="padding-top: 1em;">
+          &nbsp;
+      </div>
+        {% comment %} Every list in the body gets the site list style {% endcomment %}
+        {% assign content = content | replace: "<ul>", '<ul class="common-list">' %}
+        {{ content }}
+      </div>
+
+      <div class="newsletter-issue-footer">
+        <a class="link" href="{{ newsletterText.archive-url }}">{{ newslettersText.back-to-list }}</a>
+      </div>
+    </article>
+  </section>
+
+{% comment  %} 
+    <section id="newsletter-subscribe" class="content-narrow">
+      <div class="prose-simple">
+        <h2>{{ newsletterText.title }}</h2>
+        <p>{{ newsletterText.text }}</p>
+        {% include newsletter-subscribe.html lang=page.lang id="newsletter-issue" always=true %}
+      </div>
+    </section>
+   {% endcomment %}
+</div>

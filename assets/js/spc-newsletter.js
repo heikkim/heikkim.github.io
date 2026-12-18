@@ -25,9 +25,14 @@ function spc_newsletterForms() {
  *
  * A form marked as always stays on the page. It is there to be used, not to
  * tell the visitor whether they have subscribed already.
+ *
+ * A subscribe block marked with "js-newsletter-block" goes away with the
+ * form, so that a subscriber is not left with a heading and a text and
+ * nothing under them.
  */
 function spc_newsletterHideForms() {
     spc_newsletterForms().not(".js-newsletter-always").addClass("d-none");
+    $(".js-newsletter-block").addClass("d-none");
 }
 
 /*

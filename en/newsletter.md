@@ -15,21 +15,25 @@ meta_description: "Occasional notes on AI strategy, governance and leading the c
 <section class="content-narrow mx-auto page-hero">
   <div class="prose-simple">
     <h1>{{ newsletterText.title }}</h1>
-    <p class="excerpt">{{ newsletterText.text }}</p>
     <p>
       The newsletter is a record of learnings about AI in client work. What worked, what did not, and where
       companies usually get stuck.
     </p>
+
+    <p class="newsletter-archive-link">
+      <a class="content-link" href="{{ newsletterText.archive-url }}">{{ newsletterText.archive-link }}</a>
+    </p>
+
     <h2>Topics</h2>
     <ul class="success-list">
-      <li><strong>AI strategy:</strong> where AI strategy really starts, and why it does not begin with the tool.</li>
-      <li><strong>Governance:</strong> practical decisions and practical rules, not documentation work.</li>
-      <li><strong>Leadership:</strong> how AI changes what a leader actually does at work.</li>
+      <li><strong>AI strategy:</strong> defining strategic goals for AI utilisation, as part of the overall business strategy of the company.</li>
+      <li><strong>Governance:</strong> practical decisions and practical rules concerning AI use.</li>
+      <li><strong>Leadership:</strong> leading the AI transformation in the company, and change in leadership in the AI age.</li>
     </ul>
 
     <h2>Frequency</h2>
     <p>
-      Once or twice a month. The first one will be out late 2026.
+      Once or twice a month.
     </p>
 
     <h2>Focus is on what matters</h2>

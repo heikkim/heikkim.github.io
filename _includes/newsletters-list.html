@@ -1,0 +1,31 @@
+{% comment %}
+  The list of the published newsletter issues.
+
+  The newest issue comes first. Every issue is one line: the date of the
+  issue first, then the title of the issue, both inside the link.
+
+  Parameters:
+  - lang: the language of the issues, "en" by default
+{% endcomment %}
+{%- assign lang = include.lang | default: "en" -%}
+{%- assign curlang = site.languages | where: "code", lang | first -%}
+{%- assign newslettersText = site.data.sitetext.en.newsletters -%}
+{%- if curlang.locale and curlang.locale != "" and curlang.locale != nil -%}
+  {%- assign newslettersText = site.data.sitetext[curlang.locale].newsletters -%}
+{%- endif -%}
+
+{%- assign issues = site.newsletters | where: "lang", lang | sort: "date" | reverse -%}
+
+{% if issues.size == 0 %}
+  <p class="no-articles">{{ newslettersText.no-issues }}</p>
+{% else %}
+  <ul class="newsletter-list">
+    {% for issue in issues %}
+      <li>
+        <a href="{{ issue.url | relative_url }}">
+          <time class="date" datetime="{{ issue.date | date_to_xmlschema }}">{{ issue.date | date: newslettersText.date-format }}</time>
+          {{ issue.title }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}

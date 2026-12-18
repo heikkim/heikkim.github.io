@@ -57,6 +57,8 @@ collections:
   articles:
     output: true
     permalink: /articles/:categories/:title/
+  newsletters:
+    output: true
 
 feed:
   excerpt_only: true
@@ -66,6 +68,8 @@ feed:
       path: null
     articles:
       path: "/feed.xml"
+    newsletters:
+      path: "/newsletters/feed.xml"
 
 defaults:
   # ---- The default language of an article ----------------------
@@ -96,6 +100,19 @@ defaults:
       lang: en
       layout: post
       permalink: /en/articles/:categories/:title/
+
+  # ---- The newsletters ----------------------------------------
+  # The issues of the newsletter live in _newsletters/<lang>. The list
+  # of the published issues is at /en/newsletters/, the issues
+  # themselves at /en/newsletters/<slug>/.
+  - scope:
+      path: "_newsletters/en"
+      type: "newsletters"
+    values:
+      author: HM
+      lang: en
+      layout: newsletter
+      permalink: /en/newsletters/:title/
 
   # ---- Categories ----------------------------------------------
   # One entry per category folder. The folder name is the slug of

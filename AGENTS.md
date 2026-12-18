@@ -90,6 +90,35 @@ _articles/<lang>/<category>/<slug>.md      e.g. _articles/fi/leadership/johtajan
 
 **Old URLs:** the articles that were published under `/posts/` keep their old address working through a small static page with a meta refresh, e.g. `posts/2026/11/12/<slug>/index.html`. GitHub Pages cannot send a real HTTP 301, so the canonical link on that page does the work for the search engines.
 
+## The newsletters
+
+The newsletter is sent by email once or twice a month. The issues are also on the site, so that a reader can read them there and so that the issues are found by the search engines.
+
+The issues are a Jekyll **collection** of their own, `newsletters`:
+
+```
+_newsletters/en/<slug>.md      e.g. _newsletters/en/getting-off-the-ground-with-ai.md
+```
+
+- The issues are in English only. The list of them is at `/en/newsletters/`, the issues themselves at `/en/newsletters/<slug>/`.
+- The list page is `en/newsletters/index.md`, the listing comes from `_includes/newsletters-list.html`.
+- The info page of the newsletter is `newsletter.md` and `en/newsletter.md`. Both link to the list under the intro text. The Finnish link says that the list is in English.
+- The layout of an issue is `_layouts/newsletter.html`: the headline, the date, the text, a link back to the list and the subscription form.
+
+**Front matter keys:**
+- `date` - the date of the issue, ISO 8601 with an offset. A date in the future holds the issue back.
+- `title` - the headline of the issue and the label of the link in the list.
+- `excerpt` - the summary of the issue. It is not shown on the issue page, it is the summary of the entry in the feed.
+- `published` - Jekyll builds only the issues with `published: true`.
+- `lang_vers` - the URL of the other language version. The issues are in English only, so it points at the newsletter info page of the other language.
+
+**Writing a new issue:**
+1. Add the file under `_newsletters/en/`, the slug is the file name.
+2. Fill in `date`, `title`, `excerpt` and the flags.
+3. A link to an article of the site opens in a new tab, the same way as in an article: `[The title]({% link _articles/en/ai-strategy/the-article.md %}){: target="_blank" rel="noopener" title="Opens in a new tab"}`.
+
+The issues have a feed of their own at `/newsletters/feed.xml`, registered in `_includes/head.html`.
+
 ## The sitetext
 
 `_data/sitetext.yml` holds the texts of the site. It has one block per language: `en` and `fi`. Each of them is also repeated under a locale key, `en-US`, `en-CA`, `en-GB`, `en-AU` and `fi-FI`, which merge the default block with a YAML anchor.

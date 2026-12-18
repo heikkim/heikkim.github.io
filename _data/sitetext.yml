@@ -286,18 +286,29 @@ en: &DEFAULT_EN
   # The newsletter subscription
   newsletter:
     title: "The AI newsletter"
-    text: "Coming up late 2026!<br />Newsletter on AI strategy, governance and leading the change, 1-2 times a month."
+    text: "Newsletter on AI strategy, governance and leading the change, 1-2 times a month."
     placeholder: "Your email address"
     submit: "Subscribe"
     success: "Thank you. The next issue is on its way."
     modal-title: "Before you go.."
-    modal-text: "Would you like an occasional newsletter on AI strategy, governance and leading change? Coming up late 2026!"
+    modal-text: "Would you like an occasional newsletter on AI strategy, governance and leading change?"
     close: "Close"
     # The info page of the newsletter, linked from the footer
     info-link: "Read more about the AI Newsletter"
     info-url: "/en/newsletter.html"
+    # The list of the published newsletters, linked from the info page
+    archive-link: "Read the past AI Newsletters"
+    archive-url: "/en/newsletters/"
     # The endpoint of the newsletter service. Empty until it is wired.
     action: "https://api.web3forms.com/submit"
+
+  # The list of the published newsletters
+  newsletters:
+    title: "Past AI Newsletters"
+    text: "Every issue of the StrongPoint Consulting newsletter, here in one place."
+    back-to-list: "Back to the past newsletters"
+    no-issues: "No newsletters here yet."
+    date-format: "%d %b %Y"
 
   contact:
     title: "Let's talk AI."
@@ -617,16 +628,20 @@ fi: &DEFAULT_FI
   # The newsletter subscription
   newsletter:
     title: "Tekoälyuutiskirje"
-    text: "Tulossa loppuvuodesta 2026!<br />Saat sähköpostiisi näkemyksiä tekoälystrategiasta ja muutoksen johtamisesta 1-2 kertaa kuussa."
+    text: "Saat sähköpostiisi näkemyksiä tekoälystrategiasta ja muutoksen johtamisesta 1-2 kertaa kuussa."
     placeholder: "Sähköpostiosoitteesi"
     submit: "Tilaa"
     success: "Kiitos. Seuraavat Näkemykset ovat matkalla."
     modal-title: "Ennen kuin menet.."
-    modal-text: "Haluatko sähköpostiisi näkemyksiä tekoälystrategiasta ja muutoksen johtamisesta 1-2 kertaa kuussa? Voit aina hypätä pois kyydistä myöhemmin. Alkaa loppuvuodesta 2026!"
+    modal-text: "Haluatko sähköpostiisi näkemyksiä tekoälystrategiasta ja muutoksen johtamisesta 1-2 kertaa kuussa? Voit aina hypätä pois kyydistä myöhemmin."
     close: "Sulje"
     # The info page of the newsletter, linked from the footer
     info-link: "Lue lisää tekoälyuutiskirjeestä"
     info-url: "/newsletter.html"
+    # The list of the published newsletters, linked from the info page.
+    # The list is in English only, so the link says so.
+    archive-link: "Lue aiemmat uutiskirjeet (englanniksi)"
+    archive-url: "/en/newsletters/"
     # The endpoint of the newsletter service. Empty until it is wired.
     action: "https://api.web3forms.com/submit"
 

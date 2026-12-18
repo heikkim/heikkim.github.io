@@ -63,7 +63,7 @@ a.content-link {
 
   &:hover {
     //color: color.adjust($secondary, $lightness: -5%, $space: hsl);
-    text-decoration: none;
+    text-decoration: underline;
   }
 
   &::after {

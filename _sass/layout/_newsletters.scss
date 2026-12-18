@@ -1,0 +1,67 @@
+// ==============================================================
+//  The newsletter issues and the list of them.
+//
+//  The list of the published issues is at /en/newsletters/, the
+//  issues themselves at /en/newsletters/<slug>/.
+// ==============================================================
+
+// The link to the list of the issues, on the info page of the newsletter
+.newsletter-archive-link {
+  margin: 1.5em 0 2em;
+  font-size: 1.15rem;
+}
+
+// The list of the published issues, one line per issue
+.newsletter-list {
+  margin-top: 1.5em;
+
+  li {
+    margin-bottom: 0.3em;
+    padding-left: 1em;
+    line-height: 1.6;
+
+    &::before {
+      position: absolute;
+      left: 0;
+      content: "- ";
+      color: $light;
+    }
+  }
+
+  // The link of an issue: the date first, then the title of the issue
+  a {
+    color: $body;
+    text-decoration: none;
+
+    &:hover,
+    &:focus {
+      color: $body;
+      text-decoration: underline;
+    }
+  }
+
+  // The date of the issue
+  .date {
+    color: $light;
+  }
+}
+
+// A single issue
+.newsletter-issue {
+  // The link back to the list, under the text of the issue
+  .newsletter-issue-footer {
+    margin-top: 2.5em;
+    padding-top: 1.5em;
+    border-top: 1px solid $gray-900;
+  }
+
+  // The numbered lists of the issue
+  .article-body ol {
+    margin: 1.5em 0;
+    padding-left: 1.5em;
+
+    li {
+      margin-bottom: 0.6em;
+    }
+  }
+}

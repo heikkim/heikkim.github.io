@@ -34,6 +34,7 @@ StrongPoint Consulting auttaa yrityksiä, johtoryhmiä ja hallituksia saavuttama
 - [Insights](https://strongpointconsulting.fi/en/articles/): Articles on AI Transformation, AI Strategy, and leadership in the age of AI.
 - [Collaboration Model](https://strongpointconsulting.fi/en/collaboration-model.html): Structured four-stage execution methodology (Discovery, Definition, Solution, Implementation).
 - [AI Newsletter](https://strongpointconsulting.fi/en/newsletter.html): "Insights" -newsletter about AI strategy and leading AI transformation.
+- [Past newsletters](https://strongpointconsulting.fi/en/newsletters/): Every issue of the AI newsletter, in one place.
 - [Privacy Policy](https://strongpointconsulting.fi/en/legal.html): Privacy Policy
 
 ### Company Description in English

@@ -14,24 +14,27 @@ meta_description: "Näkemyksiä tekoälystrategiasta, AI-käytännöistä ja muu
 
 <section class="content-narrow mx-auto page-hero">
   <div class="prose-simple">
-    <h1>{{ newsletterText.title }}</h1>
-    <p class="excerpt">{{ newsletterText.text }}</p>
-    
+    <h1>{{ newsletterText.title }}</h1>   
     <p>
-      Uutiskirje sisältää oppeja tekoälystä asiakastyössä, siitä, mikä on toiminut, mikä ei ole
+      Uutiskirje sisältää oppeja tekoälystä asiakastyössä, mikä toimii, mikä ei,
       ja missä yritykset yleensä kompuroivat.
     </p>
 
+    <p class="newsletter-archive-link">
+      <a class="content-link" href="{{ newsletterText.archive-url }}">{{ newsletterText.archive-link }}</a>
+    </p>
+
+
     <h2>Aihealueet</h2>
     <ul class="success-list">
-      <li><strong>Tekoälystrategia:</strong> mistä strategia oikeasti alkaa ja miksi se lähtee ongelmasta, ei työkalusta.</li>
-      <li><strong>Hallinta:</strong> käytännön päätökset ja käytännön säännöt tekoälyn käytössä yrityksissä.</li>
-      <li><strong>Johtaminen:</strong> miten tekoäly muuttaa johtajan työarkea.</li>
+      <li><strong>Tekoälystrategia:</strong> tekoälyn tarkastelu strategisella tasolla osana yrityksen liiketoimintastrategiaa.</li>
+      <li><strong>Hallinta:</strong> käytännön päätökset ja käyttösäännöt tekoälylle yrityksissä.</li>
+      <li><strong>Johtaminen:</strong> tekoälymuutoksen johtaminen, ja johtamisen muutos tekoälyn myötä.</li>
     </ul>
 
     <h2>Frekvenssi</h2>
     <p>
-      Kerran - pari kuussa. Ensimmäinen loppuvuoden 2026 aikana.
+      Kerran - pari kuussa.
     </p>
 
     <h2>Asiapainotteista sisältöä</h2>
