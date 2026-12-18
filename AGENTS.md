@@ -119,6 +119,13 @@ _newsletters/en/<slug>.md      e.g. _newsletters/en/getting-off-the-ground-with-
 
 The issues have a feed of their own at `/newsletters/feed.xml`, registered in `_includes/head.html`.
 
+**The email format:** the page of an issue is the source of the newsletter that is sent by email. With the parameter `email_format=1` the content of the issue is rendered in the width of an email, see `assets/js/spc-newsletter-email.js`.
+
+- The preface and the post scriptum of the issue live in the front matter, under `email_newsletter_preface` and `email_newsletter_post_scriptum`.
+- The body of the issue has a placeholder for each of them, a `<p>` with `style="display:none"` and the `data-intent` of the key. The script puts the text of the front matter into the placeholder and shows it.
+- The preface may hold the token `%link_self%`. The script replaces it with a link to the issue itself, the text of the link is the title of the issue.
+- The script breaks the lines of the text so that no line is wider than 690 pixels, the width of an email.
+
 ## The sitetext
 
 `_data/sitetext.yml` holds the texts of the site. It has one block per language: `en` and `fi`. Each of them is also repeated under a locale key, `en-US`, `en-CA`, `en-GB`, `en-AU` and `fi-FI`, which merge the default block with a YAML anchor.

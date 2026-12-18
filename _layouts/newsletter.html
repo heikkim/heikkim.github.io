@@ -51,6 +51,21 @@ layout: default
         <a class="link" href="{{ newsletterText.archive-url }}">{{ newslettersText.back-to-list }}</a>
       </div>
     </article>
+
+    {% comment %}
+      The data of the email format of the issue: the preface, the post
+      scriptum and the link to the issue itself. The script of the email
+      format reads them, see assets/js/spc-newsletter-email.js.
+    {% endcomment %}
+    <script type="application/json" id="newsletter-email-data">
+      {
+        "preface": {{ page.email_newsletter_preface | jsonify }},
+        "postScriptum": {{ page.email_newsletter_post_scriptum | jsonify }},
+        "linkSelfUrl": {{ page.url | absolute_url | jsonify }},
+        "linkSelfName": {{ page.title | jsonify }},
+        "publishDate": {{ page.date | date: "%Y-%m-%d" | jsonify }}
+      }
+    </script>
   </section>
 
 {% comment  %} 

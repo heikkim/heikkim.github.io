@@ -17,6 +17,7 @@ function spc_init() {
     spc_initCookieConsent(); // in spc-cookie-consent.js
 
     spc_initNewsletter(); // in spc-newsletter.js
+    spc_initNewsletterEmail(); // in spc-newsletter-email.js
 
     spc_bindCookieChangeToLangMenu();
 
