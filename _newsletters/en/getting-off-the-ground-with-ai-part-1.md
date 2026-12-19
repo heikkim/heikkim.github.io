@@ -4,7 +4,7 @@ author: HM
 date: 2026-12-18T12:00:00+02:00
 last_modified_at: 2026-12-18T12:00:00+02:00
 title: "Getting off the ground with AI, part 1"
-meta_description: "The first StrongPoint Consulting newslette: how to get moving with AI, from the first use case to the rules of safe AI use."
+meta_description: "The first StrongPoint Consulting newsletter: how to get moving with AI, from the first use case to the rules of safe AI use."
 # The excerpt is not shown on the issue page, it is the summary of the issue
 # in the feed.
 excerpt: >
@@ -91,7 +91,7 @@ Hope this helps you in finding a way to get moving with AI. And if you need help
 <br /><br />
 Wishing you merry holidays ahead!
 
-Regards,
+Regards,<br />
 Heikki
 
 <p style="display:none" data-intent="email_newsletter_post_scriptum"></p>

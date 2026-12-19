@@ -1,9 +1,9 @@
 <head>
-  {% if site.analytics.google and jekyll.environment == "production"%}
+  {% if site.analytics.google and jekyll.environment == "production" %}
     <!-- Google Analytics is loaded only after the visitor has accepted analytics cookies -->
-  <script>
-    window.spcAnalyticsId = "{{ site.analytics.google }}";
-  </script>
+    <script>
+          window.spcAnalyticsId = "{{ site.analytics.google }}";
+    </script>
   {% endif %}
 
   <!-- The visitor preference cookie (consent, language, ...) -->
@@ -13,23 +13,39 @@
   {% assign curlang = site.languages | where: "code", page.lang | first %}
 
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Language" content="{{ curlang.code }}">
-    
-  <meta name="StrongPoint Consulting" />
-  <meta name="keywords" content="{{ page.meta_keywords | default: "ai consulting,ai coaching,fractional ai leadership,ai transformation,ai strategy,agentic ai" }}" />
-  <meta name="description" content="{{ page.meta_description | default: site.description }}" />
-  <meta name="robots" content="index, follow">
-  
-  <link rel="canonical" href="{{ page.url | absolute_url }}" />
-  <link rel="describedby" href="{{ "/llms.txt" | absolute_url }}">
-  <title>{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta http-equiv="Content-Language" content="{{ curlang.code }}" />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="{{ "/favicon-32x32.png" | absolute_url }}">
-  <link rel="icon" type="image/png" sizes="16x16" href="{{ "/favicon-16x16.png" | absolute_url }}">
-  <link rel="apple-touch-icon" sizes="180x180" href="{{ "/apple-touch-icon.png" | absolute_url }}">
-  <link rel="manifest" href="{{ "/site.webmanifest" | absolute_url }}">
-  <link rel="icon" href="{{ "/favicon.ico" | absolute_url }}">
+  <meta name="StrongPoint Consulting" />
+  <meta name="keywords" content="{{ page.meta_keywords | default: site.data.sitetext[curlang.locale].meta_default_keywords }}" />
+  <meta name="description" content="{{ page.meta_description | default: site.description }}" />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="canonical" href="{{ page.url | absolute_url }}" />
+  <link rel="describedby" href="{{ "/llms.txt" | absolute_url }}" />
+  <title>
+    {% if page.title %}
+      {{ page.title }}
+    {% else %}
+      {{ site.title }}{% endif %}
+  </title>
+
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="32x32"
+    href="{{ "/favicon-32x32.png" | absolute_url }}" />
+  <link
+    rel="icon"
+    type="image/png"
+    sizes="16x16"
+    href="{{ "/favicon-16x16.png" | absolute_url }}" />
+  <link
+    rel="apple-touch-icon"
+    sizes="180x180"
+    href="{{ "/apple-touch-icon.png" | absolute_url }}" />
+  <link rel="manifest" href="{{ "/site.webmanifest" | absolute_url }}" />
+  <link rel="icon" href="{{ "/favicon.ico" | absolute_url }}" />
 
   {% include head-link-alternate.html %}
 
@@ -38,15 +54,15 @@
   <meta property="og:image" content="{{ "/assets/img/logo_300x300_bgblack.png" | absolute_url }}" />
   <meta property="og:image:alt" content="{% if page.meta_og_image_alt %}{{ page.meta_og_image_alt }}{% else %}{{ site.title }}{% endif %}" />
   <meta property="og:locale" content="{{ curlang.htmllang }}" />
-  <meta itemprop="name" content="{{ site.title }}">
-  <meta itemprop="image" content="{{ "/assets/img/logo_300x300_bgblack.png" | absolute_url }}">
+  <meta itemprop="name" content="{{ site.title }}" />
+  <meta itemprop="image" content="{{ "/assets/img/logo_300x300_bgblack.png" | absolute_url }}" />
   <meta property="og:url" content="{{ page.url | absolute_url }}" />
   <meta property="og:site_name" content="{{ site.title }}" />
-  
-  {% if page.layout == "post" or page.path contains "posts/index.md" %}
+
+  {% if page.layout == "post" or page.path contains "posts/index.md" or page.layout == "newsletter" %}
     {% comment  %} 
-    <meta property="og:type" is is set by posts-head-section-additions.html!
-    {% endcomment %}
+                                                                                              <meta property="og:type" is is set by posts-head-section-additions.html!
+                                                                {% endcomment %}
     {% include posts-head-section-additions.html %}
   {% else %}
     <meta property="og:type" content="website" />
@@ -54,17 +70,28 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 
-  <link type="application/atom+xml" rel="alternate" href="{{ "/feed.xml" | absolute_url }}" title="Insights | StrongPoint Consulting" />
-  <link type="application/atom+xml" rel="alternate" href="{{ "/newsletters/feed.xml" | absolute_url }}" title="AI Newsletter | StrongPoint Consulting" />
+  <link
+    type="application/atom+xml"
+    rel="alternate"
+    href="{{ "/feed.xml" | absolute_url }}"
+    title="Insights | StrongPoint Consulting" />
+  <link
+    type="application/atom+xml"
+    rel="alternate"
+    href="{{ "/newsletters/feed.xml" | absolute_url }}"
+    title="AI Newsletter | StrongPoint Consulting" />
 
-  <!-- Fonts -->
+    <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Black+Ops+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet" />
 
-  <!-- Bootstrap core CSS -->
+    <!-- Bootstrap core CSS -->
   <link href="/assets/css/bootstrap.css" rel="stylesheet" />
 
-  <!-- Custom styles for this theme --> 
+    <!-- Custom styles for this theme -->
   <link href="/assets/css/agency.css" rel="stylesheet" />
 </head>

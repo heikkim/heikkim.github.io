@@ -10,6 +10,8 @@
 # English (default)
 # -----------------
 en: &DEFAULT_EN
+  meta_default_keywords: "ai consulting,ai coaching,fractional ai leadership,ai transformation,ai strategy,agentic ai"
+
   header:
     intro: "A hands-on AI consultancy<br />for your company to get <span class=\"animated-keyword\">ahead</span>."
     text: "Competitive edge, uplifted productivity & accelerated operations for senior business leaders, boards and companies."
@@ -366,6 +368,8 @@ en-AU:
 #
 #
 fi: &DEFAULT_FI
+  meta_default_keywords: "ai-konsultointi,tekoälykonsultointi,ai-valmennus,tekoälyvalmennus,fractional ai leader,tekoälyjohtaja,ai-transformaatio,tekoälytransformaatio,ai-strategia,tekoälystrategia,agenttinen ai,tekoälyagentit"
+
   header:
     intro: "Käytännönläheistä tekoälykonsultointia, <span class=\"line\">viemään yrityksesi <span class=\"animated-keyword\">kärkipaikalle</span>.</span>"
     text: Kilpailuetua, parempaa tuottavuutta ja nopeampaa toimintaa johdolle, hallituksille ja yrityksille.
